@@ -1,0 +1,1098 @@
+[
+  {
+    "kind": "settled",
+    "axis": "buy-box-structure",
+    "stage": "commitment",
+    "scope": "desktop",
+    "family": "right-column-stack",
+    "brands": 101,
+    "of": 117,
+    "text": "Right Column Stack: 101 of 117 brands on desktop"
+  },
+  {
+    "kind": "settled",
+    "axis": "collection-grid-density",
+    "stage": "evaluation",
+    "scope": "home:desktop",
+    "family": "strict-multi-column",
+    "brands": 40,
+    "of": 41,
+    "text": "Strict Multi-Column: 40 of 41 brands on desktop home pages"
+  },
+  {
+    "kind": "settled",
+    "axis": "merchandising-entry",
+    "stage": "orientation",
+    "scope": "collection:desktop",
+    "family": "direct-product-grid",
+    "brands": 47,
+    "of": 52,
+    "text": "Direct Product Grid: 47 of 52 brands on desktop collection pages"
+  },
+  {
+    "kind": "settled",
+    "axis": "nav-architecture",
+    "stage": "orientation",
+    "scope": "mobile",
+    "family": "hamburger-menu",
+    "brands": 104,
+    "of": 113,
+    "text": "Hidden Hamburger Menu: 104 of 113 brands on mobile"
+  },
+  {
+    "kind": "settled",
+    "axis": "product-detail-disclosure",
+    "stage": "evaluation",
+    "scope": "product:mobile",
+    "family": "vertical-accordions",
+    "brands": 120,
+    "of": 128,
+    "text": "Vertical Accordions: 120 of 128 brands on mobile product pages"
+  },
+  {
+    "kind": "settled",
+    "axis": "sub-category-navigation",
+    "stage": "orientation",
+    "scope": "collection:mobile",
+    "family": "horizontal-text-pills",
+    "brands": 14,
+    "of": 16,
+    "text": "Horizontal Text or Pills: 14 of 16 brands on mobile collection pages"
+  },
+  {
+    "kind": "settled",
+    "axis": "trust-signal-placement",
+    "stage": "confidence",
+    "scope": "product:desktop",
+    "family": "immediately-below-cta",
+    "brands": 61,
+    "of": 64,
+    "text": "Immediately Below CTA: 61 of 64 brands on desktop product pages"
+  },
+  {
+    "kind": "category-split",
+    "axis": "filter-presentation",
+    "stage": "orientation",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "horizontal-bar",
+        "brands": 7,
+        "of": 10
+      },
+      {
+        "category": "apparel",
+        "family": "horizontal-bar",
+        "brands": 4,
+        "of": 7
+      },
+      {
+        "category": "beauty",
+        "family": "horizontal-bar",
+        "brands": 8,
+        "of": 13
+      },
+      {
+        "category": "food-bev",
+        "family": "horizontal-bar",
+        "brands": 4,
+        "of": 7
+      },
+      {
+        "category": "home",
+        "family": "horizontal-bar",
+        "brands": 4,
+        "of": 10
+      },
+      {
+        "category": "outdoor",
+        "family": "left-sidebar",
+        "brands": 8,
+        "of": 11
+      },
+      {
+        "category": "pets",
+        "family": "left-sidebar",
+        "brands": 4,
+        "of": 6
+      },
+      {
+        "category": "wellness",
+        "family": "horizontal-bar",
+        "brands": 6,
+        "of": 14
+      }
+    ],
+    "text": "Accessories: Horizontal Bar (7 of 10) · Beauty: Horizontal Bar (8 of 13) · Outdoor: Left Sidebar (8 of 11) · Pets: Left Sidebar (4 of 6)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "ground-tone",
+    "stage": "attention",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "base-with-sections",
+        "brands": 15,
+        "of": 23
+      },
+      {
+        "category": "apparel",
+        "family": "solid-white-ground",
+        "brands": 20,
+        "of": 23
+      },
+      {
+        "category": "beauty",
+        "family": "base-with-sections",
+        "brands": 14,
+        "of": 23
+      },
+      {
+        "category": "food-bev",
+        "family": "solid-tinted-ground",
+        "brands": 12,
+        "of": 21
+      },
+      {
+        "category": "home",
+        "family": "solid-white-ground",
+        "brands": 16,
+        "of": 24
+      },
+      {
+        "category": "outdoor",
+        "family": "base-with-sections",
+        "brands": 17,
+        "of": 22
+      },
+      {
+        "category": "pets",
+        "family": "base-with-sections",
+        "brands": 14,
+        "of": 17
+      },
+      {
+        "category": "wellness",
+        "family": "base-with-sections",
+        "brands": 16,
+        "of": 22
+      }
+    ],
+    "text": "Accessories: Base with Blocked Sections (15 of 23) · Apparel: Solid White Ground (20 of 23) · Beauty: Base with Blocked Sections (14 of 23) · Home: Solid White Ground (16 of 24) · Outdoor: Base with Blocked Sections (17 of 22) · Pets: Base with Blocked Sections (14 of 17) · Wellness: Base with Blocked Sections (16 of 22)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "ground-tone",
+    "stage": "attention",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "solid-white-ground",
+        "brands": 18,
+        "of": 25
+      },
+      {
+        "category": "apparel",
+        "family": "solid-white-ground",
+        "brands": 23,
+        "of": 24
+      },
+      {
+        "category": "beauty",
+        "family": "solid-white-ground",
+        "brands": 16,
+        "of": 25
+      },
+      {
+        "category": "food-bev",
+        "family": "solid-tinted-ground",
+        "brands": 11,
+        "of": 21
+      },
+      {
+        "category": "home",
+        "family": "solid-white-ground",
+        "brands": 18,
+        "of": 25
+      },
+      {
+        "category": "outdoor",
+        "family": "solid-white-ground",
+        "brands": 19,
+        "of": 24
+      },
+      {
+        "category": "pets",
+        "family": "base-with-sections",
+        "brands": 12,
+        "of": 18
+      },
+      {
+        "category": "wellness",
+        "family": "base-with-sections",
+        "brands": 12,
+        "of": 24
+      }
+    ],
+    "text": "Accessories: Solid White Ground (18 of 25) · Apparel: Solid White Ground (23 of 24) · Beauty: Solid White Ground (16 of 25) · Home: Solid White Ground (18 of 25) · Outdoor: Solid White Ground (19 of 24) · Pets: Base with Blocked Sections (12 of 18)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "merchandising-entry",
+    "stage": "orientation",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "direct-product-grid",
+        "brands": 8,
+        "of": 15
+      },
+      {
+        "category": "apparel",
+        "family": "category-carousel",
+        "brands": 3,
+        "of": 7
+      },
+      {
+        "category": "beauty",
+        "family": "direct-product-carousel",
+        "brands": 9,
+        "of": 12
+      },
+      {
+        "category": "food-bev",
+        "family": "direct-product-grid",
+        "brands": 7,
+        "of": 11
+      },
+      {
+        "category": "home",
+        "family": "direct-product-carousel",
+        "brands": 7,
+        "of": 14
+      },
+      {
+        "category": "outdoor",
+        "family": "direct-product-grid",
+        "brands": 11,
+        "of": 17
+      },
+      {
+        "category": "pets",
+        "family": "direct-product-grid",
+        "brands": 10,
+        "of": 12
+      },
+      {
+        "category": "wellness",
+        "family": "direct-product-grid",
+        "brands": 9,
+        "of": 16
+      }
+    ],
+    "text": "Beauty: Direct Product Carousel (9 of 12) · Food & beverage: Direct Product Grid (7 of 11) · Outdoor: Direct Product Grid (11 of 17) · Pets: Direct Product Grid (10 of 12)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "merchandising-entry",
+    "stage": "orientation",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "direct-product-grid",
+        "brands": 12,
+        "of": 17
+      },
+      {
+        "category": "apparel",
+        "family": "category-carousel",
+        "brands": 3,
+        "of": 8
+      },
+      {
+        "category": "beauty",
+        "family": "direct-product-carousel",
+        "brands": 9,
+        "of": 10
+      },
+      {
+        "category": "food-bev",
+        "family": "direct-product-grid",
+        "brands": 5,
+        "of": 11
+      },
+      {
+        "category": "home",
+        "family": "direct-product-carousel",
+        "brands": 9,
+        "of": 11
+      },
+      {
+        "category": "outdoor",
+        "family": "direct-product-grid",
+        "brands": 9,
+        "of": 15
+      },
+      {
+        "category": "pets",
+        "family": "direct-product-grid",
+        "brands": 7,
+        "of": 9
+      },
+      {
+        "category": "wellness",
+        "family": "direct-product-carousel",
+        "brands": 10,
+        "of": 17
+      }
+    ],
+    "text": "Accessories: Direct Product Grid (12 of 17) · Beauty: Direct Product Carousel (9 of 10) · Home: Direct Product Carousel (9 of 11) · Outdoor: Direct Product Grid (9 of 15) · Pets: Direct Product Grid (7 of 9)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "pdp-gallery-behavior",
+    "stage": "evaluation",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "left-thumbnails",
+        "brands": 8,
+        "of": 18
+      },
+      {
+        "category": "apparel",
+        "family": "vertical-scroll-grid",
+        "brands": 9,
+        "of": 13
+      },
+      {
+        "category": "beauty",
+        "family": "left-thumbnails",
+        "brands": 11,
+        "of": 12
+      },
+      {
+        "category": "food-bev",
+        "family": "bottom-thumbnails",
+        "brands": 8,
+        "of": 11
+      },
+      {
+        "category": "home",
+        "family": "left-thumbnails",
+        "brands": 8,
+        "of": 18
+      },
+      {
+        "category": "outdoor",
+        "family": "bottom-thumbnails",
+        "brands": 11,
+        "of": 21
+      },
+      {
+        "category": "pets",
+        "family": "bottom-thumbnails",
+        "brands": 8,
+        "of": 15
+      },
+      {
+        "category": "wellness",
+        "family": "bottom-thumbnails",
+        "brands": 6,
+        "of": 17
+      }
+    ],
+    "text": "Apparel: Vertical Scroll or Grid (9 of 13) · Beauty: Left Thumbnails (11 of 12) · Food & beverage: Bottom Thumbnails (8 of 11)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "pdp-gallery-behavior",
+    "stage": "evaluation",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "horizontal-swipe",
+        "brands": 12,
+        "of": 16
+      },
+      {
+        "category": "apparel",
+        "family": "horizontal-swipe",
+        "brands": 12,
+        "of": 15
+      },
+      {
+        "category": "beauty",
+        "family": "horizontal-swipe",
+        "brands": 7,
+        "of": 12
+      },
+      {
+        "category": "food-bev",
+        "family": "bottom-thumbnails",
+        "brands": 7,
+        "of": 16
+      },
+      {
+        "category": "home",
+        "family": "horizontal-swipe",
+        "brands": 12,
+        "of": 18
+      },
+      {
+        "category": "outdoor",
+        "family": "horizontal-swipe",
+        "brands": 10,
+        "of": 18
+      },
+      {
+        "category": "pets",
+        "family": "bottom-thumbnails",
+        "brands": 10,
+        "of": 15
+      },
+      {
+        "category": "wellness",
+        "family": "bottom-thumbnails",
+        "brands": 8,
+        "of": 16
+      }
+    ],
+    "text": "Accessories: Horizontal Swipe Carousel (12 of 16) · Apparel: Horizontal Swipe Carousel (12 of 15) · Home: Horizontal Swipe Carousel (12 of 18) · Pets: Bottom Thumbnails (10 of 15)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "photography-register",
+    "stage": "evaluation",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "contextual-photography-shift",
+        "brands": 16,
+        "of": 25
+      },
+      {
+        "category": "apparel",
+        "family": "mixed-gallery-presentation",
+        "brands": 9,
+        "of": 15
+      },
+      {
+        "category": "beauty",
+        "family": "pure-studio-isolation",
+        "brands": 10,
+        "of": 16
+      },
+      {
+        "category": "food-bev",
+        "family": "mixed-gallery-presentation",
+        "brands": 6,
+        "of": 13
+      },
+      {
+        "category": "home",
+        "family": "contextual-photography-shift",
+        "brands": 12,
+        "of": 24
+      },
+      {
+        "category": "outdoor",
+        "family": "contextual-photography-shift",
+        "brands": 20,
+        "of": 23
+      },
+      {
+        "category": "pets",
+        "family": "contextual-photography-shift",
+        "brands": 14,
+        "of": 18
+      },
+      {
+        "category": "wellness",
+        "family": "pure-studio-isolation",
+        "brands": 16,
+        "of": 24
+      }
+    ],
+    "text": "Accessories: Contextual Photography Shift (16 of 25) · Apparel: Mixed Gallery Presentation (9 of 15) · Beauty: Pure Studio Isolation (10 of 16) · Outdoor: Contextual Photography Shift (20 of 23) · Pets: Contextual Photography Shift (14 of 18) · Wellness: Pure Studio Isolation (16 of 24)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "photography-register",
+    "stage": "evaluation",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "contextual-photography-shift",
+        "brands": 14,
+        "of": 22
+      },
+      {
+        "category": "apparel",
+        "family": "pure-studio-isolation",
+        "brands": 11,
+        "of": 18
+      },
+      {
+        "category": "beauty",
+        "family": "pure-studio-isolation",
+        "brands": 11,
+        "of": 16
+      },
+      {
+        "category": "food-bev",
+        "family": "mixed-gallery-presentation",
+        "brands": 9,
+        "of": 16
+      },
+      {
+        "category": "home",
+        "family": "contextual-photography-shift",
+        "brands": 12,
+        "of": 19
+      },
+      {
+        "category": "outdoor",
+        "family": "contextual-photography-shift",
+        "brands": 15,
+        "of": 21
+      },
+      {
+        "category": "pets",
+        "family": "contextual-photography-shift",
+        "brands": 11,
+        "of": 15
+      },
+      {
+        "category": "wellness",
+        "family": "pure-studio-isolation",
+        "brands": 17,
+        "of": 22
+      }
+    ],
+    "text": "Accessories: Contextual Photography Shift (14 of 22) · Apparel: Pure Studio Isolation (11 of 18) · Beauty: Pure Studio Isolation (11 of 16) · Home: Contextual Photography Shift (12 of 19) · Outdoor: Contextual Photography Shift (15 of 21) · Pets: Contextual Photography Shift (11 of 15) · Wellness: Pure Studio Isolation (17 of 22)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "product-card-anatomy",
+    "stage": "evaluation",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "info-with-variants",
+        "brands": 10,
+        "of": 16
+      },
+      {
+        "category": "apparel",
+        "family": "info-with-variants",
+        "brands": 8,
+        "of": 12
+      },
+      {
+        "category": "beauty",
+        "family": "action-oriented-cta",
+        "brands": 7,
+        "of": 12
+      },
+      {
+        "category": "food-bev",
+        "family": "action-oriented-cta",
+        "brands": 7,
+        "of": 11
+      },
+      {
+        "category": "home",
+        "family": "info-with-variants",
+        "brands": 5,
+        "of": 16
+      },
+      {
+        "category": "outdoor",
+        "family": "basic-info-only",
+        "brands": 6,
+        "of": 17
+      },
+      {
+        "category": "pets",
+        "family": "action-oriented-cta",
+        "brands": 7,
+        "of": 15
+      },
+      {
+        "category": "wellness",
+        "family": "action-oriented-cta",
+        "brands": 9,
+        "of": 17
+      }
+    ],
+    "text": "Accessories: Information with Variants (10 of 16) · Apparel: Information with Variants (8 of 12) · Food & beverage: Action-Oriented with CTA (7 of 11)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "section-seam",
+    "stage": "orientation",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "hard-edges",
+        "brands": 13,
+        "of": 23
+      },
+      {
+        "category": "apparel",
+        "family": "whitespace-only",
+        "brands": 11,
+        "of": 18
+      },
+      {
+        "category": "beauty",
+        "family": "hard-edges",
+        "brands": 11,
+        "of": 17
+      },
+      {
+        "category": "food-bev",
+        "family": "hard-edges",
+        "brands": 12,
+        "of": 16
+      },
+      {
+        "category": "home",
+        "family": "hard-edges",
+        "brands": 14,
+        "of": 18
+      },
+      {
+        "category": "outdoor",
+        "family": "mixed-transitions",
+        "brands": 16,
+        "of": 22
+      },
+      {
+        "category": "pets",
+        "family": "hard-edges",
+        "brands": 16,
+        "of": 17
+      },
+      {
+        "category": "wellness",
+        "family": "hard-edges",
+        "brands": 15,
+        "of": 23
+      }
+    ],
+    "text": "Apparel: Whitespace Only (11 of 18) · Beauty: Hard Edges (11 of 17) · Food & beverage: Hard Edges (12 of 16) · Home: Hard Edges (14 of 18) · Outdoor: Mixed Transitions (16 of 22) · Pets: Hard Edges (16 of 17) · Wellness: Hard Edges (15 of 23)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "section-seam",
+    "stage": "orientation",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "mixed-transitions",
+        "brands": 15,
+        "of": 22
+      },
+      {
+        "category": "apparel",
+        "family": "mixed-transitions",
+        "brands": 8,
+        "of": 15
+      },
+      {
+        "category": "beauty",
+        "family": "hard-edges",
+        "brands": 11,
+        "of": 18
+      },
+      {
+        "category": "food-bev",
+        "family": "hard-edges",
+        "brands": 18,
+        "of": 22
+      },
+      {
+        "category": "home",
+        "family": "hard-edges",
+        "brands": 12,
+        "of": 19
+      },
+      {
+        "category": "outdoor",
+        "family": "mixed-transitions",
+        "brands": 13,
+        "of": 20
+      },
+      {
+        "category": "pets",
+        "family": "hard-edges",
+        "brands": 14,
+        "of": 18
+      },
+      {
+        "category": "wellness",
+        "family": "hard-edges",
+        "brands": 17,
+        "of": 24
+      }
+    ],
+    "text": "Accessories: Mixed Transitions (15 of 22) · Beauty: Hard Edges (11 of 18) · Food & beverage: Hard Edges (18 of 22) · Home: Hard Edges (12 of 19) · Outdoor: Mixed Transitions (13 of 20) · Pets: Hard Edges (14 of 18) · Wellness: Hard Edges (17 of 24)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "social-proof-density",
+    "stage": "confidence",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "no-social-proof",
+        "brands": 14,
+        "of": 19
+      },
+      {
+        "category": "apparel",
+        "family": "card-level-ratings",
+        "brands": 8,
+        "of": 18
+      },
+      {
+        "category": "beauty",
+        "family": "card-level-ratings",
+        "brands": 13,
+        "of": 16
+      },
+      {
+        "category": "food-bev",
+        "family": "card-level-ratings",
+        "brands": 11,
+        "of": 17
+      },
+      {
+        "category": "home",
+        "family": "card-level-ratings",
+        "brands": 7,
+        "of": 23
+      },
+      {
+        "category": "outdoor",
+        "family": "title-level-ratings",
+        "brands": 15,
+        "of": 22
+      },
+      {
+        "category": "pets",
+        "family": "card-level-ratings",
+        "brands": 8,
+        "of": 18
+      },
+      {
+        "category": "wellness",
+        "family": "card-level-ratings",
+        "brands": 16,
+        "of": 24
+      }
+    ],
+    "text": "Accessories: No Social Proof (14 of 19) · Beauty: Card-Level Ratings (13 of 16) · Food & beverage: Card-Level Ratings (11 of 17) · Outdoor: Title-Level Ratings (15 of 22) · Wellness: Card-Level Ratings (16 of 24)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "social-proof-density",
+    "stage": "confidence",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "no-social-proof",
+        "brands": 15,
+        "of": 20
+      },
+      {
+        "category": "apparel",
+        "family": "card-level-ratings",
+        "brands": 5,
+        "of": 12
+      },
+      {
+        "category": "beauty",
+        "family": "card-level-ratings",
+        "brands": 14,
+        "of": 17
+      },
+      {
+        "category": "food-bev",
+        "family": "card-level-ratings",
+        "brands": 10,
+        "of": 19
+      },
+      {
+        "category": "home",
+        "family": "card-level-ratings",
+        "brands": 7,
+        "of": 15
+      },
+      {
+        "category": "outdoor",
+        "family": "title-level-ratings",
+        "brands": 14,
+        "of": 21
+      },
+      {
+        "category": "pets",
+        "family": "card-level-ratings",
+        "brands": 8,
+        "of": 15
+      },
+      {
+        "category": "wellness",
+        "family": "card-level-ratings",
+        "brands": 16,
+        "of": 23
+      }
+    ],
+    "text": "Accessories: No Social Proof (15 of 20) · Beauty: Card-Level Ratings (14 of 17) · Outdoor: Title-Level Ratings (14 of 21) · Wellness: Card-Level Ratings (16 of 23)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "type-voice",
+    "stage": "attention",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "all-sans-serif",
+        "brands": 13,
+        "of": 25
+      },
+      {
+        "category": "apparel",
+        "family": "all-sans-serif",
+        "brands": 12,
+        "of": 22
+      },
+      {
+        "category": "beauty",
+        "family": "all-sans-serif",
+        "brands": 13,
+        "of": 22
+      },
+      {
+        "category": "food-bev",
+        "family": "serif-display-sans-body",
+        "brands": 12,
+        "of": 20
+      },
+      {
+        "category": "home",
+        "family": "serif-display-sans-body",
+        "brands": 17,
+        "of": 24
+      },
+      {
+        "category": "outdoor",
+        "family": "all-sans-serif",
+        "brands": 15,
+        "of": 21
+      },
+      {
+        "category": "pets",
+        "family": "all-sans-serif",
+        "brands": 12,
+        "of": 18
+      },
+      {
+        "category": "wellness",
+        "family": "all-sans-serif",
+        "brands": 16,
+        "of": 24
+      }
+    ],
+    "text": "Food & beverage: Serif Display, Sans Body (12 of 20) · Home: Serif Display, Sans Body (17 of 24) · Outdoor: All Sans-Serif (15 of 21) · Pets: All Sans-Serif (12 of 18) · Wellness: All Sans-Serif (16 of 24)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "type-voice",
+    "stage": "attention",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "all-sans-serif",
+        "brands": 11,
+        "of": 21
+      },
+      {
+        "category": "apparel",
+        "family": "all-sans-serif",
+        "brands": 11,
+        "of": 22
+      },
+      {
+        "category": "beauty",
+        "family": "all-sans-serif",
+        "brands": 11,
+        "of": 20
+      },
+      {
+        "category": "food-bev",
+        "family": "serif-display-sans-body",
+        "brands": 13,
+        "of": 22
+      },
+      {
+        "category": "home",
+        "family": "serif-display-sans-body",
+        "brands": 17,
+        "of": 23
+      },
+      {
+        "category": "outdoor",
+        "family": "all-sans-serif",
+        "brands": 13,
+        "of": 20
+      },
+      {
+        "category": "pets",
+        "family": "all-sans-serif",
+        "brands": 13,
+        "of": 18
+      },
+      {
+        "category": "wellness",
+        "family": "all-sans-serif",
+        "brands": 13,
+        "of": 24
+      }
+    ],
+    "text": "Home: Serif Display, Sans Body (17 of 23) · Outdoor: All Sans-Serif (13 of 20) · Pets: All Sans-Serif (13 of 18)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "variant-selection-style",
+    "stage": "commitment",
+    "scope": "desktop",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "visual-swatches",
+        "brands": 9,
+        "of": 13
+      },
+      {
+        "category": "apparel",
+        "family": "mixed-inputs",
+        "brands": 9,
+        "of": 11
+      },
+      {
+        "category": "beauty",
+        "family": "visual-swatches",
+        "brands": 4,
+        "of": 6
+      },
+      {
+        "category": "food-bev",
+        "family": "dropdown-menus",
+        "brands": 2,
+        "of": 5
+      },
+      {
+        "category": "home",
+        "family": "visual-swatches",
+        "brands": 8,
+        "of": 12
+      },
+      {
+        "category": "outdoor",
+        "family": "visual-swatches",
+        "brands": 11,
+        "of": 16
+      },
+      {
+        "category": "pets",
+        "family": "text-buttons",
+        "brands": 5,
+        "of": 11
+      },
+      {
+        "category": "wellness",
+        "family": "visual-swatches",
+        "brands": 4,
+        "of": 9
+      }
+    ],
+    "text": "Accessories: Visual Swatches (9 of 13) · Apparel: Mixed Inputs (9 of 11) · Beauty: Visual Swatches (4 of 6) · Home: Visual Swatches (8 of 12) · Outdoor: Visual Swatches (11 of 16)"
+  },
+  {
+    "kind": "category-split",
+    "axis": "variant-selection-style",
+    "stage": "commitment",
+    "scope": "mobile",
+    "categories": [
+      {
+        "category": "accessories",
+        "family": "visual-swatches",
+        "brands": 12,
+        "of": 19
+      },
+      {
+        "category": "apparel",
+        "family": "mixed-inputs",
+        "brands": 6,
+        "of": 9
+      },
+      {
+        "category": "beauty",
+        "family": "text-buttons",
+        "brands": 3,
+        "of": 6
+      },
+      {
+        "category": "food-bev",
+        "family": "dropdown-menus",
+        "brands": 3,
+        "of": 7
+      },
+      {
+        "category": "home",
+        "family": "visual-swatches",
+        "brands": 11,
+        "of": 15
+      },
+      {
+        "category": "outdoor",
+        "family": "visual-swatches",
+        "brands": 11,
+        "of": 15
+      },
+      {
+        "category": "pets",
+        "family": "mixed-inputs",
+        "brands": 3,
+        "of": 10
+      },
+      {
+        "category": "wellness",
+        "family": "visual-swatches",
+        "brands": 5,
+        "of": 7
+      }
+    ],
+    "text": "Accessories: Visual Swatches (12 of 19) · Apparel: Mixed Inputs (6 of 9) · Home: Visual Swatches (11 of 15) · Outdoor: Visual Swatches (11 of 15) · Wellness: Visual Swatches (5 of 7)"
+  }
+]

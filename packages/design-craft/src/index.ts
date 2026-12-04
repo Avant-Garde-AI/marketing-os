@@ -18,5 +18,6 @@ export * from "./axis-merge.js";
 export * from "./conversion.js";
 export * from "./report.js";
 export * from "./taxonomy.js";
+export * from "./atlas.js";
 export { createOpenAIVisionModel, type OpenAIVisionConfig } from "./adapters/openai-vision.js";
 export { createOpenAIAxisJudge, createOpenAIEmbedder, createOpenAIMergeJudge, createOpenAITaxonomyGrouper, parseVerdicts, type OpenAIEndpointConfig } from "./adapters/openai-text.js";

@@ -1,6 +1,6 @@
 {
   "schema": "design-craft/taxonomy@1",
-  "vocabularyRef": "axes:23/values:296/brands:77",
+  "vocabularyRef": "axes:28/values:502/brands:190",
   "grouper": "gemini-3.1-pro-preview+families@1",
   "axes": {
     "accent-economy": {
@@ -8,49 +8,93 @@
         {
           "key": "strict-monochrome",
           "label": "Strict Monochrome",
-          "description": "The interface relies entirely on black, white, and greys, with no distinct accent color for interactive elements, letting product imagery provide all color.",
+          "description": "The interface relies entirely on black, white, and greys, using no accent color and letting product imagery provide all color.",
           "values": [
             "monochrome-ui",
             "monochrome-ui-elements",
-            "strict-monochrome-ui",
             "minimal-accent-color",
+            "zero-accent-color",
+            "strict-monochrome-ui",
+            "minimal-accent",
+            "monochrome-chrome",
             "monochrome-with-product-color",
-            "strict-monochrome",
-            "zero-accent-color"
+            "strict-monochrome"
           ]
         },
         {
-          "key": "sparse-functional-accents",
+          "key": "sparse-functional",
           "label": "Sparse Functional Accents",
-          "description": "Accent color is used sparingly, primarily to highlight interactive elements like primary buttons, links, and widgets.",
+          "description": "Accent color is used very sparingly, reserved only for specific functional elements like a primary call-to-action, links, or utility banners.",
           "values": [
             "sparse-functional-accents",
             "low-accent-usage",
-            "high-contrast-action-color",
+            "sparse-brand-color-accents",
+            "brand-color-accents",
+            "brand-color-ctas",
+            "brand-color-functional-accents",
+            "brand-color-primary-actions",
+            "monochrome-with-utility-accents",
+            "red-brand-accents",
             "sparse-brand-color"
           ]
         },
         {
-          "key": "promotional-accents",
-          "label": "Promotional Accents",
-          "description": "Accent color is reserved almost exclusively to draw attention to sales, discounts, and promotional badges.",
+          "key": "promotional-only",
+          "label": "Promotional Accents Only",
+          "description": "Accent color is reserved almost exclusively to highlight sales, discounts, and promotional messaging.",
           "values": [
-            "heavy-promotional-red",
-            "promotional-color-coding",
-            "red-for-promotions",
             "red-sale-accents",
-            "semantic-color-accents",
+            "sparse-red-accents",
             "sparse-promotional-color",
-            "sparse-red-accents"
+            "promotional-red-accents",
+            "heavy-promotional-red",
+            "promotional-accent-color",
+            "promotional-banner-accent",
+            "promotional-color-coding",
+            "promotional-yellow-accents",
+            "red-for-promotions",
+            "red-for-sale-pricing"
           ]
         },
         {
-          "key": "liberal-color-usage",
-          "label": "Liberal Color Usage",
-          "description": "Brand or bright colors are used liberally across the interface for backgrounds, badges, highlights, and buttons.",
+          "key": "prominent-brand",
+          "label": "Prominent Brand Accents",
+          "description": "A single brand color is used consistently and prominently across primary actions, banners, and interactive highlights.",
           "values": [
+            "high-contrast-action-color",
+            "prominent-brand-color-accents",
+            "dominant-brand-color-accent",
+            "consistent-brand-color-accents",
+            "high-contrast-functional-accent",
+            "prominent-brand-accent"
+          ]
+        },
+        {
+          "key": "heavy-color-floods",
+          "label": "Heavy Color Floods",
+          "description": "Accent color is used extensively, flooding large UI blocks, backgrounds, and dominating the visual hierarchy.",
+          "values": [
+            "dominant-brand-color",
+            "dominant-brand-color-ui",
+            "prominent-brand-color",
+            "structural-color-floods",
+            "heavy-brand-color-ui"
+          ]
+        },
+        {
+          "key": "semantic-multi-color",
+          "label": "Semantic Multi-Color",
+          "description": "Two or more distinct accent colors are used, each assigned a specific semantic role such as action versus promotion.",
+          "values": [
+            "dual-functional-accents",
+            "dual-promotional-accents",
+            "dual-accent-colors",
             "high-contrast-accents",
-            "structural-color-floods"
+            "dual-brand-accents",
+            "dual-color-accents",
+            "functional-multi-color-accents",
+            "semantic-color-accents",
+            "vibrant-multi-color-ui"
           ]
         }
       ]
@@ -58,63 +102,84 @@
     "announcement-bar-treatment": {
       "families": [
         {
-          "key": "static-message",
-          "label": "Static Message",
-          "description": "The bar displays a single, persistent message without any animation or rotation.",
+          "key": "static-message-bar",
+          "label": "Static Message Bar",
+          "description": "A persistent, non-moving strip displaying a single promotional message or utility links.",
           "values": [
-            "static-text-bar",
-            "static-text-strip",
             "static-text-banner",
+            "static-text-strip",
+            "static-text-bar",
             "static-text-with-link",
             "solid-color-text-strip",
             "solid-color-static-bar",
             "solid-color-text-banner",
             "static-promotional-bar",
-            "static-text-only"
+            "static-text-only",
+            "static-text-with-button"
           ]
         },
         {
-          "key": "message-carousel",
-          "label": "Message Carousel",
-          "description": "The bar cycles through multiple messages, typically providing arrows for manual navigation.",
+          "key": "interactive-carousel",
+          "label": "Interactive Carousel",
+          "description": "A rotating banner that cycles through multiple messages, typically featuring manual navigation arrows.",
           "values": [
+            "text-carousel-with-arrows",
+            "carousel-text-bar",
             "interactive-text-carousel",
             "carousel-with-arrows",
-            "carousel-text-bar",
-            "text-carousel-with-arrows",
-            "rotating-text-carousel",
-            "arrow-navigated-text-carousel",
             "carousel-announcement-bar",
-            "text-carousel",
-            "interactive-carousel",
-            "navigable-text-strip"
+            "rotating-text-carousel"
           ]
         },
         {
-          "key": "carousel-with-controls",
-          "label": "Carousel with Playback Controls",
-          "description": "The rotating message carousel includes explicit pause or play buttons to control the animation.",
+          "key": "carousel-with-pause",
+          "label": "Carousel with Pause Control",
+          "description": "A rotating message carousel that includes a dedicated pause or playback button for user control.",
           "values": [
             "carousel-with-playback-controls",
-            "rotating-text-with-pause",
-            "text-with-pause-control"
+            "carousel-with-pause-toggle",
+            "text-carousel-with-pause",
+            "text-with-pause-control",
+            "rotating-text-with-pause"
           ]
         },
         {
           "key": "dismissible-bar",
           "label": "Dismissible Bar",
-          "description": "The announcement bar includes a close button, allowing the shopper to remove it from their view.",
+          "description": "An announcement bar that includes a close button, allowing the user to remove it from view.",
           "values": [
             "dismissible-carousel",
-            "dismissible-text-banner"
+            "dismissible-text-banner",
+            "dismissible-solid-bar",
+            "dismissible-static-text-bar"
           ]
         },
         {
-          "key": "scrolling-marquee",
-          "label": "Scrolling Marquee",
-          "description": "The text continuously scrolls horizontally across the screen in a marquee effect.",
+          "key": "auto-animated-bar",
+          "label": "Auto-Animated Bar",
+          "description": "A bar that automatically scrolls or rotates messages without visible manual navigation controls.",
           "values": [
-            "scrolling-text-marquee"
+            "scrolling-text-marquee",
+            "auto-rotating-text-bar"
+          ]
+        },
+        {
+          "key": "complex-or-stacked",
+          "label": "Complex or Stacked Bars",
+          "description": "Advanced treatments such as multiple stacked bars, side-by-side messages, or live countdown timers.",
+          "values": [
+            "multi-message-static-bar",
+            "promotional-countdown-bar",
+            "stacked-promotional-banners",
+            "stacked-promotional-bars"
+          ]
+        },
+        {
+          "key": "no-announcement-bar",
+          "label": "No Announcement Bar",
+          "description": "The storefront does not feature an announcement bar above the header.",
+          "values": [
+            "no-announcement-bar"
           ]
         }
       ]
@@ -122,27 +187,31 @@
     "brand-story-placement": {
       "families": [
         {
-          "key": "mid-page-split-feature",
-          "label": "mid-page-split-feature",
-          "description": "The brand's value propositions are presented mid-page in a split layout with text on one side and a lifestyle image on the other.",
+          "key": "post-hero-placement",
+          "label": "Post-Hero Placement",
+          "description": "The brand story is introduced immediately after the hero section, prioritizing brand context before product exploration.",
           "values": [
-            "mid-page-split-feature"
+            "post-hero-text-block",
+            "immediate-post-hero-story"
           ]
         },
         {
-          "key": "interleaved-with-merchandising",
-          "label": "interleaved-with-merchandising",
-          "description": "Sections explaining brand value propositions and ingredients are placed between product shopping blocks.",
+          "key": "mid-page-interleaved",
+          "label": "Mid-Page & Interleaved",
+          "description": "Brand storytelling is woven between product sections or placed mid-page to break up the shopping experience.",
           "values": [
-            "interleaved-with-merchandising"
-          ]
-        },
-        {
-          "key": "mid-page-text-block",
-          "label": "mid-page-text-block",
-          "description": "The brand's value proposition appears halfway down the page in a dedicated, solid-color text block, following product merchandising and social proof.",
-          "values": [
+            "mid-page-split-feature",
+            "interleaved-with-merchandising",
             "mid-page-text-block"
+          ]
+        },
+        {
+          "key": "bottom-page-placement",
+          "label": "Bottom Page Placement",
+          "description": "The brand story or SEO text is placed at the very bottom of the page, ensuring it does not interrupt product discovery.",
+          "values": [
+            "bottom-page-seo-block",
+            "pre-footer-text-block"
           ]
         }
       ]
@@ -150,20 +219,20 @@
     "buy-box-structure": {
       "families": [
         {
-          "key": "standard-vertical-column",
-          "label": "Standard Vertical Column",
-          "description": "The purchase interface is grouped into a single, static vertical column, typically on the right side of the page.",
+          "key": "right-column-stack",
+          "label": "Right Column Stack",
+          "description": "The purchase interface is contained in a standard, static vertical column typically on the right side of the page.",
           "values": [
             "right-column-stacked-details",
-            "standard-right-column",
+            "stacked-title-variants-cta",
             "right-column-buy-box",
-            "stacked-title-variants-cta"
+            "standard-right-column"
           ]
         },
         {
-          "key": "sticky-scroll-column",
-          "label": "Sticky Scroll Column",
-          "description": "The purchase column remains fixed in place on the screen while the user scrolls through the product images.",
+          "key": "sticky-right-column",
+          "label": "Sticky Right Column",
+          "description": "The purchase column remains fixed on the screen while the user scrolls through the image gallery.",
           "values": [
             "sticky-scroll"
           ]
@@ -171,9 +240,29 @@
         {
           "key": "split-buy-box",
           "label": "Split Buy Box",
-          "description": "The purchase elements are divided, placing the title and price above the images and the selection and checkout buttons below.",
+          "description": "The purchase elements are separated, with some sitting above the image gallery and others below it.",
           "values": [
             "split-buy-box"
+          ]
+        },
+        {
+          "key": "stacked-below-gallery",
+          "label": "Stacked Below Gallery",
+          "description": "The entire purchase interface is stacked vertically below the image gallery, common in mobile layouts.",
+          "values": [
+            "mobile-stacked-buy-box"
+          ]
+        }
+      ]
+    },
+    "cart-cross-sell": {
+      "families": [
+        {
+          "key": "vertical-product-list",
+          "label": "vertical-product-list",
+          "description": "Recommended products within the cart drawer are displayed as a vertical list of compact product rows.",
+          "values": [
+            "vertical-product-list"
           ]
         }
       ]
@@ -181,19 +270,30 @@
     "cart-surface": {
       "families": [
         {
-          "key": "slide-out-cart-drawer",
-          "label": "slide-out-cart-drawer",
-          "description": "The cart interface slides in from the right edge of the screen, overlaying the page content.",
+          "key": "slide-out-drawer",
+          "label": "Slide-Out Drawer",
+          "description": "The cart interface slides in from the edge of the screen as an overlay.",
           "values": [
             "slide-out-cart-drawer"
           ]
         },
         {
-          "key": "icon-with-badge",
-          "label": "icon-with-badge",
-          "description": "The cart is represented by a bag icon in the header, featuring a numerical badge for item count.",
+          "key": "badged-header-icon",
+          "label": "Badged Header Icon",
+          "description": "The cart is accessed via a header icon that displays a numerical badge for the item count.",
           "values": [
             "icon-with-badge"
+          ]
+        },
+        {
+          "key": "unbadged-header-icon",
+          "label": "Unbadged Header Icon",
+          "description": "The cart is accessed via a simple header icon without a persistent numerical badge or summary.",
+          "values": [
+            "unbadged-bag-icon",
+            "header-bag-icon",
+            "icon-only",
+            "simple-cart-icon"
           ]
         }
       ]
@@ -202,53 +302,49 @@
       "families": [
         {
           "key": "single-column",
-          "label": "Single Column Stack",
-          "description": "Products are displayed in a single vertical column, typically spanning the full width of the viewport.",
+          "label": "Single Column",
+          "description": "Products are displayed one per row, maximizing the size and visual impact of each item.",
           "values": [
-            "single-column-stack"
+            "single-column-grid",
+            "single-column-stack",
+            "single-column-feed",
+            "single-column-list"
           ]
         },
         {
           "key": "strict-two-column",
-          "label": "Strict Two-Column Grid",
-          "description": "Products are arranged in a continuous, unbroken two-column layout without promotional interruptions.",
+          "label": "Strict Two-Column",
+          "description": "Products are arranged in a continuous, unbroken two-column layout.",
           "values": [
-            "two-column-grid",
             "strict-two-column-grid",
-            "two-column-uniform-grid",
-            "strict-two-column"
-          ]
-        },
-        {
-          "key": "interrupted-two-column",
-          "label": "Interrupted Two-Column Grid",
-          "description": "A two-column product grid that is periodically broken by promotional tiles or full-width editorial sections.",
-          "values": [
-            "two-column-interrupted",
-            "two-column-with-promo-tiles",
-            "interrupted-two-column-grid",
-            "two-column-with-inline-promo"
+            "two-column-grid",
+            "two-column-uniform-grid"
           ]
         },
         {
           "key": "strict-multi-column",
-          "label": "Strict Multi-Column Grid",
-          "description": "Products are arranged in a rigid, uninterrupted three- or four-column layout.",
+          "label": "Strict Multi-Column",
+          "description": "Products are arranged in a dense, uninterrupted grid of three or more columns.",
           "values": [
             "strict-three-column-grid",
             "uniform-four-column-grid",
             "four-column-grid",
-            "uniform-four-column"
+            "five-column-grid"
           ]
         },
         {
-          "key": "interrupted-multi-column",
-          "label": "Interrupted Multi-Column Grid",
-          "description": "A three- or four-column product grid that is occasionally broken by promotional graphics occupying grid cells.",
+          "key": "interrupted-grid",
+          "label": "Interrupted Grid",
+          "description": "The product grid is periodically broken by promotional tiles, graphics, or section headings.",
           "values": [
-            "four-column-interrupted-grid",
+            "two-column-interrupted",
             "three-column-interrupted-grid",
-            "four-column-with-promo-tiles"
+            "four-column-interrupted-grid",
+            "four-column-with-promo-tiles",
+            "two-column-with-promo-tiles",
+            "four-column-sectioned-grid",
+            "interrupted-two-column-grid",
+            "two-column-with-inline-promo"
           ]
         }
       ]
@@ -256,23 +352,45 @@
     "cross-sell-pattern": {
       "families": [
         {
-          "key": "standard-horizontal-carousel",
-          "label": "Standard Horizontal Carousel",
-          "description": "Additional products are displayed in a standard, horizontally scrolling row or carousel.",
+          "key": "horizontal-carousel",
+          "label": "Horizontal Carousel",
+          "description": "Additional products are displayed in one or more horizontally scrolling rows.",
           "values": [
             "horizontal-scroll-cards",
             "horizontal-card-carousel",
+            "horizontal-scroll-carousel",
             "horizontal-carousel",
-            "horizontal-scroll-carousel"
+            "multiple-thematic-carousels",
+            "horizontal-product-carousels"
           ]
         },
         {
-          "key": "multiple-thematic-carousels",
-          "label": "Multiple Thematic Carousels",
-          "description": "Recommendations are separated into multiple distinct horizontal carousels based on specific themes or recommendation types.",
+          "key": "static-grid",
+          "label": "Static Grid",
+          "description": "Recommended products are presented in a fixed, non-scrolling grid or row.",
           "values": [
-            "horizontal-product-carousels",
-            "multiple-thematic-carousels"
+            "four-column-static-grid",
+            "two-column-product-grid",
+            "four-column-product-grid",
+            "static-four-column-row"
+          ]
+        },
+        {
+          "key": "embedded-add-ons",
+          "label": "Embedded Add-ons",
+          "description": "Complementary items are integrated directly into the purchase column or presented as a compact vertical list.",
+          "values": [
+            "vertical-list-in-buy-box",
+            "buy-box-carousel",
+            "vertical-add-on-list"
+          ]
+        },
+        {
+          "key": "bundle-builder",
+          "label": "Bundle Builder",
+          "description": "Users can select multiple complementary items using checkboxes to build a custom bundle.",
+          "values": [
+            "checkbox-bundle-builder"
           ]
         }
       ]
@@ -280,34 +398,50 @@
     "filter-presentation": {
       "families": [
         {
+          "key": "left-sidebar",
+          "label": "Left Sidebar",
+          "description": "Filtering options are persistently displayed in a dedicated column on the left side of the product grid.",
+          "values": [
+            "left-sidebar-accordions",
+            "left-sidebar-checkboxes"
+          ]
+        },
+        {
           "key": "horizontal-bar",
           "label": "Horizontal Bar",
-          "description": "Filtering options are displayed directly above the product grid in a horizontal layout.",
+          "description": "Filters are presented as a horizontal row of dropdowns, links, or pills directly above the product grid.",
           "values": [
             "horizontal-dropdown-bar",
-            "horizontal-text-links"
+            "horizontal-text-links",
+            "horizontal-pill-filters"
           ]
         },
         {
-          "key": "sidebar-menu",
-          "label": "Sidebar Menu",
-          "description": "Filtering options are housed in a persistent vertical sidebar next to the product grid.",
+          "key": "single-trigger",
+          "label": "Single Trigger",
+          "description": "A single button or text link opens a hidden menu or drawer containing the filtering and sorting options.",
           "values": [
-            "left-sidebar-accordions"
+            "full-width-button-trigger",
+            "inline-text-trigger",
+            "left-aligned-button-trigger",
+            "floating-pill-button"
           ]
         },
         {
-          "key": "button-trigger",
-          "label": "Button Trigger",
-          "description": "Filtering and sorting are hidden behind a button that must be clicked to access the options.",
+          "key": "split-controls",
+          "label": "Split Controls",
+          "description": "Filtering and sorting are handled by distinct, separate buttons or dropdowns arranged horizontally above the grid.",
           "values": [
-            "full-width-button-trigger"
+            "split-filter-sort-bar",
+            "split-button-and-dropdown",
+            "split-button-row",
+            "split-utility-bar"
           ]
         },
         {
           "key": "sort-only",
           "label": "Sort Only",
-          "description": "The page provides a sorting mechanism but lacks visible filtering options.",
+          "description": "The page provides a sorting mechanism but lacks any visible filtering options.",
           "values": [
             "sort-only-dropdown"
           ]
@@ -317,63 +451,83 @@
     "ground-tone": {
       "families": [
         {
-          "key": "solid-white",
-          "label": "Solid White",
-          "description": "The page uses a consistent, uninterrupted white background from top to bottom.",
+          "key": "solid-white-ground",
+          "label": "Solid White Ground",
+          "description": "The page utilizes a continuous, uninterrupted pure white background from top to bottom.",
           "values": [
-            "solid-white",
-            "solid-white-ground",
             "pure-white",
-            "pure-white-ground",
-            "uniform-white",
-            "white-base"
+            "solid-white"
           ]
         },
         {
-          "key": "solid-tint",
-          "label": "Solid Tint or Color",
-          "description": "The page uses a consistent, uninterrupted non-white background color, such as light gray, off-white, or beige.",
+          "key": "solid-tinted-ground",
+          "label": "Solid Tinted Ground",
+          "description": "The page utilizes a continuous, uninterrupted non-white background, such as gray, beige, or off-white, from top to bottom.",
           "values": [
+            "uniform-light-gray",
             "consistent-warm-off-white",
+            "uniform-off-white",
+            "warm-cream-ground",
             "warm-off-white",
             "off-white-ground",
+            "solid-color-fill",
             "solid-light-gray",
-            "solid-light-grey",
-            "uniform-light-gray",
             "continuous-warm-beige",
             "light-gray-ground",
-            "solid-color-fill",
-            "tinted-page-ground",
-            "warm-off-white-solid"
+            "solid-tinted-ground",
+            "tinted-off-white-ground",
+            "uniform-light-beige",
+            "uniform-warm-tint",
+            "warm-off-white-solid",
+            "uniform-tinted-ground"
           ]
         },
         {
-          "key": "white-with-blocks",
-          "label": "White with Contrasting Sections",
-          "description": "The primary background is white, but specific sections use tinted colors, gray bands, or full-bleed images to separate content.",
+          "key": "base-with-sections",
+          "label": "Base with Blocked Sections",
+          "description": "The page relies on a primary background color, but specific sections use full-width colored or tinted blocks to separate content.",
           "values": [
-            "white-and-light-grey-blocking",
-            "white-with-tinted-sections",
-            "white-with-color-blocks",
-            "white-and-light-grey",
-            "white-with-grey-gallery",
-            "alternating-light-neutrals",
-            "white-with-grey-blocks",
             "white-with-tinted-blocks",
+            "white-with-tinted-sections",
             "white-base-with-image-blocks",
+            "white-with-grey-gallery",
+            "white-and-light-grey",
+            "white-and-light-grey-blocking",
+            "white-with-color-blocks",
+            "white-with-gray-band",
+            "white-with-grey-blocks",
             "white-with-color-blocking",
-            "white-with-gray-band"
+            "white-with-light-gray-sections",
+            "tinted-hero-white-base",
+            "tinted-base-with-color-blocks",
+            "warm-off-white-base",
+            "warm-tinted-ground"
           ]
         },
         {
-          "key": "color-blocked",
-          "label": "Color Blocked Sections",
-          "description": "The page background shifts entirely between different solid colors, gradients, or tints for each section, rather than relying on a single base color.",
+          "key": "alternating-sections",
+          "label": "Alternating Sections",
+          "description": "The page background changes entirely from section to section, using alternating colors or full-width blocks without a single dominant base color.",
           "values": [
             "color-blocked-sections",
-            "vibrant-color-blocking",
             "alternating-color-blocks",
-            "warm-tinted-ground"
+            "vibrant-color-blocking",
+            "alternating-high-contrast-blocks",
+            "alternating-light-neutrals",
+            "alternating-tinted-blocks",
+            "alternating-white-and-grey",
+            "full-width-color-blocks"
+          ]
+        },
+        {
+          "key": "contrasting-components",
+          "label": "Contrasting Components",
+          "description": "The page uses a background color that contrasts with the background color of specific product cards or containers to frame them.",
+          "values": [
+            "light-grey-with-white-cards",
+            "warm-off-white-ground",
+            "white-page-grey-cards",
+            "tinted-page-ground"
           ]
         }
       ]
@@ -381,33 +535,62 @@
     "hero-composition": {
       "families": [
         {
-          "key": "left-aligned-overlay",
-          "label": "Left-Aligned Overlay",
-          "description": "A static, full-bleed background image with text and calls-to-action overlaid on the left side.",
+          "key": "full-bleed-static-overlay",
+          "label": "Full-Bleed Static Overlay",
+          "description": "The hero is a single edge-to-edge image with text and actions overlaid directly on top.",
           "values": [
+            "full-bleed-centered-overlay",
             "full-bleed-image-overlay",
-            "full-bleed-text-overlay",
+            "full-bleed-image-left-text",
             "full-bleed-bottom-left-content",
-            "full-bleed-image-left-text"
-          ]
-        },
-        {
-          "key": "centered-overlay",
-          "label": "Centered Overlay",
-          "description": "A static, full-bleed background image with text and calls-to-action centered directly over the image.",
-          "values": [
-            "full-bleed-background-image",
             "full-bleed-image-centered-overlay",
-            "full-bleed-centered-overlay"
+            "full-bleed-background-image",
+            "full-bleed-text-overlay",
+            "full-bleed-image-left-text-only",
+            "full-bleed-image-right-text",
+            "full-bleed-bottom-left-text",
+            "full-bleed-with-floating-card"
           ]
         },
         {
-          "key": "carousel-overlay",
-          "label": "Carousel Overlay",
-          "description": "A full-bleed image carousel or slider with overlaid text and calls-to-action.",
+          "key": "full-bleed-carousel",
+          "label": "Full-Bleed Carousel",
+          "description": "The hero is an edge-to-edge slider or carousel of images with overlaid text.",
           "values": [
             "full-bleed-carousel-overlay",
-            "full-bleed-image-carousel"
+            "full-bleed-image-carousel",
+            "full-bleed-carousel-centered-overlay"
+          ]
+        },
+        {
+          "key": "separated-image-text",
+          "label": "Separated Image and Text",
+          "description": "The hero separates photography and text into distinct, non-overlapping vertical or horizontal blocks.",
+          "values": [
+            "stacked-image-and-text-block",
+            "stacked-image-and-text",
+            "split-text-and-image-block",
+            "stacked-text-above-image"
+          ]
+        },
+        {
+          "key": "text-only-header",
+          "label": "Text-Only Header",
+          "description": "The first screen omits photography entirely, using only typography and solid colors to introduce the page.",
+          "values": [
+            "typographic-header-only",
+            "text-only-header",
+            "solid-color-text-block",
+            "text-only-category-header"
+          ]
+        },
+        {
+          "key": "contained-image-banner",
+          "label": "Contained Image Banner",
+          "description": "The hero image sits within the page margins rather than stretching edge-to-edge.",
+          "values": [
+            "contained-image-left-text",
+            "contained-promotional-banner"
           ]
         }
       ]
@@ -415,33 +598,45 @@
     "hero-message-mode": {
       "families": [
         {
-          "key": "promotional-sale-message",
-          "label": "Promotional Sale Message",
-          "description": "The hero section leads with a direct discount, sale event, or promotional offer to drive immediate conversion.",
+          "key": "promotional-offer",
+          "label": "Promotional Offer",
+          "description": "The hero message leads with a specific discount, sale event, or promotional offer.",
           "values": [
             "promotional-sale-announcement",
-            "promotional-announcement",
             "promotional-campaign-announcement",
-            "promotional-sale-headline",
             "direct-promotional-offer",
+            "promotional-sale-headline",
             "typographic-sale-announcement",
-            "promotional-text-overlay",
-            "direct-sale-announcement"
+            "direct-sale-announcement",
+            "promotional-text-overlay"
           ]
         },
         {
-          "key": "campaign-or-collection",
-          "label": "Campaign or Collection",
-          "description": "The primary text introduces a new product line, season, or thematic concept rather than a hard promotional discount.",
+          "key": "thematic-or-newness",
+          "label": "Thematic or Newness",
+          "description": "The hero message introduces a seasonal concept, campaign theme, or new collection.",
           "values": [
-            "new-collection-announcement",
-            "thematic-campaign-headline"
+            "thematic-campaign-headline",
+            "new-collection-announcement"
+          ]
+        },
+        {
+          "key": "category-product-focus",
+          "label": "Category or Product Focus",
+          "description": "The hero message literally states the category or product name, sometimes with a brief functional description or benefit.",
+          "values": [
+            "literal-category-title",
+            "category-title-overlay",
+            "category-introduction",
+            "category-title-description",
+            "category-descriptive-headline",
+            "product-title-and-benefit"
           ]
         },
         {
           "key": "purely-visual",
           "label": "Purely Visual",
-          "description": "The hero section relies entirely on imagery without overlaid text, deferring messaging to subsequent sections.",
+          "description": "The hero section relies entirely on imagery without any primary text or messaging.",
           "values": [
             "purely-visual-hero"
           ]
@@ -451,28 +646,62 @@
     "merchandising-entry": {
       "families": [
         {
-          "key": "standard-carousel",
-          "label": "Standard Carousel",
-          "description": "Shoppers browse products by swiping horizontally through one or more standard product carousels.",
+          "key": "direct-product-grid",
+          "label": "Direct Product Grid",
+          "description": "Shoppers are routed directly to individual products displayed in a static, multi-column grid layout.",
+          "values": [
+            "immediate-product-grid",
+            "tabbed-product-grid"
+          ]
+        },
+        {
+          "key": "direct-product-carousel",
+          "label": "Direct Product Carousel",
+          "description": "Shoppers are routed directly to individual products displayed in a horizontally scrolling row or carousel.",
           "values": [
             "horizontal-product-carousel",
+            "tabbed-product-carousel",
             "horizontal-product-carousels"
           ]
         },
         {
-          "key": "tabbed-carousel",
-          "label": "Tabbed Carousel",
-          "description": "Shoppers can filter the initial product carousel using built-in tabs for categories or genders.",
+          "key": "category-carousel",
+          "label": "Category Carousel",
+          "description": "Shoppers are routed to product categories via a horizontally scrolling row of image-led tiles or cards.",
           "values": [
-            "tabbed-product-carousel"
+            "horizontal-category-carousel",
+            "horizontal-category-tiles",
+            "horizontal-category-thumbnails",
+            "visual-category-carousel",
+            "visual-category-navigation"
           ]
         },
         {
-          "key": "product-grid",
-          "label": "Product Grid",
-          "description": "Shoppers are presented with a static, multi-column grid of products immediately following the hero section.",
+          "key": "category-grid",
+          "label": "Category Grid",
+          "description": "Shoppers are routed to product categories via a static grid of lifestyle or product images.",
           "values": [
-            "immediate-product-grid"
+            "visual-category-grid"
+          ]
+        }
+      ]
+    },
+    "motion-language": {
+      "families": [
+        {
+          "key": "scrolling-marquee-banner",
+          "label": "scrolling-marquee-banner",
+          "description": "A continuous, auto-scrolling text marquee is used to separate the hero section from the subsequent content.",
+          "values": [
+            "scrolling-marquee-banner"
+          ]
+        },
+        {
+          "key": "hero-video-background",
+          "label": "hero-video-background",
+          "description": "The hero section utilizes a looping background video, indicated by a visible pause control in the bottom corner.",
+          "values": [
+            "hero-video-background"
           ]
         }
       ]
@@ -481,32 +710,42 @@
       "families": [
         {
           "key": "hamburger-menu",
-          "label": "Hamburger Menu",
-          "description": "Primary navigation is hidden behind a hamburger icon to keep the header compact, often accompanied by utility icons.",
+          "label": "Hidden Hamburger Menu",
+          "description": "Primary navigation is hidden behind a toggleable hamburger icon to save space and prioritize a clean header.",
           "values": [
             "hamburger-left-icons-right",
             "hamburger-and-icons",
             "hamburger-menu",
-            "hamburger-left-actions-right",
-            "hamburger-and-utility-icons",
+            "left-logo-right-icons",
             "hamburger-left-logo-center",
+            "hamburger-center-logo",
+            "hamburger-and-utility-icons",
+            "left-logo-right-utilities",
+            "logo-left-utility-right",
             "hamburger-with-exposed-search",
+            "left-aligned-logo-and-menu",
             "hamburger-and-icon-row",
+            "mobile-hamburger-center-logo",
             "hamburger-left-logo-center-cart-right",
             "hamburger-menu-right",
+            "mobile-split-header",
             "right-aligned-hamburger"
           ]
         },
         {
-          "key": "horizontal-inline-links",
-          "label": "Horizontal Inline Links",
-          "description": "Primary navigation is fully exposed as a horizontal list of links in the same row as the logo and utilities.",
+          "key": "inline-horizontal",
+          "label": "Inline Horizontal Links",
+          "description": "Primary navigation links are displayed horizontally in a single line alongside the brand logo and utility icons.",
           "values": [
-            "horizontal-text-links",
-            "centered-horizontal-links",
             "inline-center-links",
+            "horizontal-text-links",
+            "left-aligned-inline-nav",
+            "left-logo-inline-links",
+            "centered-horizontal-links",
+            "left-aligned-logo-and-links",
             "inline-horizontal-links",
             "centered-inline-links",
+            "left-logo-center-links",
             "horizontal-dropdown",
             "horizontal-links",
             "horizontal-top-nav",
@@ -516,43 +755,46 @@
         {
           "key": "split-navigation",
           "label": "Split Navigation",
-          "description": "The header is split, typically with a centered logo and navigation links on one side balanced by utilities on the other.",
+          "description": "Primary navigation links are divided and placed on either side of a centrally aligned brand logo.",
           "values": [
             "split-nav-center-logo",
             "centered-logo-split-navigation",
-            "split-inline-navigation",
-            "split-utility-header",
-            "split-left-links-center-logo"
+            "balanced-split-navigation",
+            "split-link-navigation"
           ]
         },
         {
           "key": "two-tier-stacked",
-          "label": "Two-Tier Stacked",
-          "description": "Navigation links are placed in a dedicated second row below the main header containing the logo and utilities.",
+          "label": "Two-Tier Stacked Links",
+          "description": "Primary navigation links are placed on a separate row or tier directly below the main header containing the logo and utilities.",
           "values": [
-            "two-tier-header",
+            "two-tier-centered-logo",
             "centered-logo-stacked-links",
-            "horizontal-text-row",
-            "two-tier-centered-logo"
+            "two-tier-header",
+            "two-tier-left-logo",
+            "two-tier-split-header",
+            "horizontal-text-row"
           ]
         },
         {
           "key": "scrollable-navigation",
           "label": "Scrollable Navigation",
-          "description": "Categories or subcategories are presented in a horizontally scrollable list, often supplementing a hamburger menu.",
+          "description": "Navigation includes a horizontally scrollable list of links or pills, allowing users to swipe through categories.",
           "values": [
             "hamburger-and-scrollable-links",
             "hamburger-and-pill-scroll",
             "horizontal-scroll-subnav",
-            "horizontal-scroll-text-links"
+            "horizontal-scroll-text-links",
+            "two-tier-mobile-header"
           ]
         },
         {
-          "key": "other",
-          "label": "Other",
-          "description": "Navigation architectures that do not fit the primary structural patterns.",
+          "key": "floating-transparent",
+          "label": "Floating or Transparent Header",
+          "description": "The header floats or is transparent over the hero image, integrating the navigation directly into the top visual.",
           "values": [
-            "transparent-header-over-hero"
+            "transparent-header-over-hero",
+            "floating-pill-header"
           ]
         }
       ]
@@ -560,51 +802,66 @@
     "offer-framing": {
       "families": [
         {
-          "key": "standard-plain-price",
-          "label": "Standard Plain Price",
-          "description": "The price is displayed plainly without any promotional styling, comparative framing, or badges.",
+          "key": "standard-pricing",
+          "label": "Standard Pricing",
+          "description": "The price is displayed plainly without any promotional badging, strikethroughs, or alternative payment options.",
           "values": [
-            "standard-price-display",
-            "unadorned-price-display"
-          ]
-        },
-        {
-          "key": "price-with-installments",
-          "label": "Price with Installments",
-          "description": "The primary price is shown alongside options to pay in installments via third-party services.",
-          "values": [
-            "standard-price-with-installments",
-            "price-with-installments"
+            "standard-price-display"
           ]
         },
         {
           "key": "strikethrough-pricing",
           "label": "Strikethrough Pricing",
-          "description": "The original price is crossed out next to the new sale price, which may be highlighted in a contrasting color.",
+          "description": "Discounted items display the original price crossed out alongside the new sale price, without explicit savings badges.",
           "values": [
+            "strikethrough-sale-pricing",
             "strikethrough-red-sale-price",
             "strikethrough-original-red-sale",
-            "strikethrough-sale-pricing"
+            "red-sale-then-strikethrough",
+            "colored-sale-price-with-strikethrough",
+            "red-strikethrough-original-price"
           ]
         },
         {
-          "key": "strikethrough-with-badge",
-          "label": "Strikethrough with Badge",
-          "description": "The original price is crossed out and accompanied by a badge highlighting the savings or percentage off.",
+          "key": "explicit-savings-callout",
+          "label": "Explicit Savings Callout",
+          "description": "Discounts are highlighted with explicit savings text or percentage badges in addition to strikethrough pricing.",
           "values": [
             "strikethrough-with-percentage-badge",
+            "strikethrough-and-savings-badge",
             "strikethrough-with-badge",
-            "strikethrough-and-savings-badge"
+            "strikethrough-and-savings-text",
+            "strikethrough-red-price-and-percentage"
           ]
         },
         {
           "key": "price-in-cta",
           "label": "Price in CTA",
-          "description": "The price, whether standard or discounted, is displayed directly inside the primary add-to-cart button.",
+          "description": "The product price is integrated directly into the primary add-to-cart button rather than just being displayed as standalone text.",
           "values": [
             "price-integrated-in-cta",
+            "strikethrough-in-cta",
             "price-inside-cta",
-            "strikethrough-in-cta"
+            "dual-price-display"
+          ]
+        },
+        {
+          "key": "payment-and-subscription",
+          "label": "Payment and Subscription Options",
+          "description": "The price is displayed alongside alternative payment methods like installments or subscription toggles.",
+          "values": [
+            "standard-price-with-installments",
+            "price-with-installments",
+            "radio-button-subscription-toggle"
+          ]
+        },
+        {
+          "key": "hidden-pricing",
+          "label": "Hidden Pricing",
+          "description": "Product prices are intentionally omitted from the display, requiring the user to click through to see them.",
+          "values": [
+            "hidden-pricing",
+            "price-omitted-from-cards"
           ]
         }
       ]
@@ -614,48 +871,50 @@
         {
           "key": "horizontal-swipe",
           "label": "Horizontal Swipe Carousel",
-          "description": "Shoppers browse images by swiping horizontally through a carousel, often indicated by dots or a progress bar.",
+          "description": "Images are browsed by swiping horizontally, often indicated by dots, a progress bar, or a peek of the next image.",
           "values": [
-            "horizontal-swipe-carousel",
             "horizontal-swipe-with-dots",
-            "horizontal-swipe-gallery",
             "horizontal-swipe-with-progress-bar",
-            "paginated-swipe-carousel",
-            "peek-carousel"
+            "horizontal-swipe-carousel",
+            "horizontal-swipe-gallery",
+            "peek-carousel",
+            "peek-horizontal-swipe"
           ]
         },
         {
           "key": "bottom-thumbnails",
           "label": "Bottom Thumbnails",
-          "description": "A large main image is displayed with a row of clickable thumbnails positioned below it.",
+          "description": "A large main image is accompanied by a row or grid of clickable thumbnails below it.",
           "values": [
             "hero-with-thumbnail-row",
-            "carousel-with-thumbnails"
+            "carousel-with-thumbnails",
+            "hero-with-thumbnail-grid"
           ]
         },
         {
           "key": "left-thumbnails",
           "label": "Left Thumbnails",
-          "description": "A large main image is displayed with a vertical column of clickable thumbnails positioned to its left.",
+          "description": "A large main image is navigated via a vertical column of thumbnails positioned to its left.",
           "values": [
             "left-vertical-thumbnails",
-            "left-thumbnail-gallery",
-            "left-thumbnail-carousel"
+            "left-thumbnail-carousel",
+            "left-thumbnail-gallery"
           ]
         },
         {
           "key": "vertical-scroll-grid",
-          "label": "Vertical Scroll Grid",
-          "description": "Product images are arranged in a grid layout that the shopper scrolls through vertically.",
+          "label": "Vertical Scroll or Grid",
+          "description": "Images are arranged in a vertical stack or grid that the user scrolls through, rather than a single main stage.",
           "values": [
             "two-column-scroll-grid",
+            "stacked-vertical-images",
             "asymmetric-image-grid"
           ]
         },
         {
           "key": "static-image",
           "label": "Static Image",
-          "description": "A single, static product image is displayed without any carousel or thumbnails.",
+          "description": "The primary product image is a single, static shot without a carousel or thumbnails.",
           "values": [
             "static-hero-image"
           ]
@@ -665,53 +924,49 @@
     "photography-register": {
       "families": [
         {
-          "key": "isolated-studio-product",
-          "label": "Isolated Studio Product",
-          "description": "Products are shown exclusively as clean, isolated studio shots on neutral backgrounds.",
+          "key": "pure-studio-isolation",
+          "label": "Pure Studio Isolation",
+          "description": "All photography relies on clean, isolated studio shots on neutral, white, or tinted backgrounds without lifestyle context.",
           "values": [
             "isolated-studio-shots",
-            "isolated-on-light-grey",
-            "studio-isolation-on-grey",
             "studio-product-on-grey",
-            "studio-product-shots"
-          ]
-        },
-        {
-          "key": "studio-model-only",
-          "label": "Studio Model Only",
-          "description": "Products are presented exclusively on models against a consistent studio backdrop.",
-          "values": [
+            "studio-on-grey",
+            "studio-isolation-on-grey",
             "studio-model-shots",
-            "studio-on-grey"
+            "studio-on-tinted-ground",
+            "isolated-studio-on-white",
+            "studio-on-warm-tint",
+            "studio-product-shots",
+            "studio-shots-on-white"
           ]
         },
         {
-          "key": "mixed-gallery",
-          "label": "Mixed Gallery",
-          "description": "The same gallery or grid alternates between clean studio shots and contextual lifestyle or model photography.",
+          "key": "mixed-gallery-presentation",
+          "label": "Mixed Gallery Presentation",
+          "description": "The same gallery or grid alternates between clean studio product shots and contextual lifestyle or model photography.",
           "values": [
             "mixed-studio-and-lifestyle",
-            "studio-product-and-lifestyle-mix",
             "studio-product-and-lifestyle",
+            "studio-product-and-lifestyle-mix",
             "mixed-model-and-product-shots"
           ]
         },
         {
-          "key": "contextual-shift",
-          "label": "Contextual Shift",
-          "description": "The photographic style changes based on the page section, such as using lifestyle images for heroes and studio shots for product cards.",
+          "key": "contextual-photography-shift",
+          "label": "Contextual Photography Shift",
+          "description": "The photographic style shifts based on the page section, typically using lifestyle imagery for heroes or categories and studio shots for product cards.",
           "values": [
-            "studio-lifestyle-mix",
             "lifestyle-hero-studio-products",
             "studio-hero-lifestyle-details",
-            "studio-product-lifestyle-ugc",
-            "studio-products-and-lifestyle-context"
+            "studio-products-and-lifestyle-context",
+            "studio-lifestyle-mix",
+            "studio-product-lifestyle-ugc"
           ]
         },
         {
           "key": "stylized-still-life",
           "label": "Stylized Still Life",
-          "description": "Product imagery relies on highly stylized, brightly colored studio shots with props and floating elements rather than simple isolation.",
+          "description": "Product imagery uses highly stylized, brightly colored studio shots with props and floating elements rather than simple isolation or lifestyle.",
           "values": [
             "studio-and-stylized-still-life"
           ]
@@ -721,40 +976,75 @@
     "product-card-anatomy": {
       "families": [
         {
-          "key": "basic-static-info",
-          "label": "Basic Static Info",
-          "description": "Cards display only essential, non-interactive product details like the image, title, price, and subtitle.",
+          "key": "basic-info-only",
+          "label": "Basic Information Only",
+          "description": "Cards display only essential product details like the image, title, price, and optional badges or subtitles, without interactive elements or social proof.",
           "values": [
             "image-title-price",
-            "image-title-price-subtitle"
+            "image-title-price-subtitle",
+            "image-badge-subtitle-title-price",
+            "image-badge-title-price",
+            "image-badges-title-price",
+            "image-badges-title-subtitle-price"
           ]
         },
         {
-          "key": "info-with-swatches",
-          "label": "Info with Swatches",
-          "description": "Cards include color swatches alongside the basic image, title, and price, allowing shoppers to see available variants.",
+          "key": "info-with-variants",
+          "label": "Information with Variants",
+          "description": "Cards include color swatches or variant counts alongside basic product information, allowing shoppers to see available options at a glance.",
           "values": [
             "image-title-price-swatches",
             "image-swatches-subtitle-title-price",
-            "image-swatches-badge-title-price"
+            "image-swatches-badge-title-price",
+            "image-badge-title-subtitle-swatches-price",
+            "image-title-price-color-swatches",
+            "image-swatches-title-price-promo",
+            "image-title-price-color-count"
           ]
         },
         {
-          "key": "swatches-and-ratings",
-          "label": "Swatches and Ratings",
-          "description": "Cards display social proof via star ratings or reviews in addition to swatches and basic product details.",
+          "key": "info-with-ratings",
+          "label": "Information with Ratings",
+          "description": "Cards incorporate star ratings and reviews alongside basic information and potential variants to provide social proof directly on the listing.",
           "values": [
             "image-swatches-title-price-rating",
-            "image-swatches-title-reviews-price"
+            "image-title-price-rating",
+            "image-rating-title-price-subtitle",
+            "image-swatches-subtitle-title-price-rating",
+            "image-badge-rating-title-subtitle-price",
+            "image-badges-title-price-swatches",
+            "image-swatches-title-reviews-price",
+            "image-title-price-rating-variants"
           ]
         },
         {
-          "key": "quick-add-actions",
-          "label": "Quick Add Actions",
-          "description": "Cards include a prominent call-to-action button or quick-add icon directly on the card for immediate purchasing.",
+          "key": "action-oriented-cta",
+          "label": "Action-Oriented with CTA",
+          "description": "Cards feature a prominent call-to-action button or quick-add icon, enabling shoppers to add items to their cart directly from the card.",
           "values": [
+            "image-title-rating-button-with-price",
+            "image-rating-title-subtitle-price-button",
+            "image-price-title-rating-cta",
+            "image-title-price-quick-add",
+            "image-title-subtitle-button",
+            "image-title-subtitle-price-cta",
+            "image-title-subtitle-price-in-button",
+            "image-title-subtitle-rating-price-cta",
+            "image-title-cta-with-price",
+            "image-title-price-button",
             "image-details-swatches-quick-add",
-            "image-title-rating-button-with-price"
+            "image-quick-add-title-price-swatches",
+            "image-title-rating-desc-price-cta",
+            "image-title-subtitle-price-quick-add",
+            "image-title-subtitle-rating-button"
+          ]
+        },
+        {
+          "key": "editorial-no-price",
+          "label": "Editorial (No Price)",
+          "description": "Cards intentionally omit the price, focusing instead on the product image, title, and descriptive text for an editorial or catalog feel.",
+          "values": [
+            "image-title-subtitle"
           ]
         }
       ]
@@ -766,21 +1056,62 @@
           "label": "Vertical Accordions",
           "description": "Long-form details are hidden within vertically stacked, collapsible accordion panels.",
           "values": [
+            "buy-box-accordions",
+            "vertical-accordion-list",
+            "stacked-accordion-panels",
             "stacked-accordions",
             "expandable-accordion-list",
-            "stacked-accordion-panels",
-            "vertical-accordion-list",
-            "buy-box-accordions",
-            "vertical-accordion-group",
             "vertical-accordions"
           ]
         },
         {
           "key": "horizontal-tabs",
           "label": "Horizontal Tabs",
-          "description": "Long-form details are organized into horizontal tabs that reveal different sections of text when clicked.",
+          "description": "Details are organized into horizontal tabs that reveal different sections of content when clicked.",
           "values": [
             "horizontal-tab-group"
+          ]
+        },
+        {
+          "key": "inline-text",
+          "label": "Inline Text",
+          "description": "Details are presented fully expanded as standard text blocks without requiring interaction to reveal them.",
+          "values": [
+            "inline-text-blocks"
+          ]
+        }
+      ]
+    },
+    "promotional-overlay": {
+      "families": [
+        {
+          "key": "interruptive-modal",
+          "label": "Interruptive Modal",
+          "description": "A blocking, centered or full-screen modal interrupts the browsing experience to present an offer or capture an email.",
+          "values": [
+            "centered-email-capture-modal",
+            "full-screen-email-capture"
+          ]
+        },
+        {
+          "key": "edge-anchored-tab",
+          "label": "Edge-Anchored Tab",
+          "description": "A persistent promotional tab is anchored flush to the side or bottom edge of the screen, remaining visible without blocking content.",
+          "values": [
+            "sticky-side-tab",
+            "sticky-bottom-left-tab",
+            "bottom-anchored-promo-tab"
+          ]
+        },
+        {
+          "key": "floating-corner-widget",
+          "label": "Floating Corner Widget",
+          "description": "A non-blocking promotional bubble or module hovers in a corner of the viewport as the user scrolls.",
+          "values": [
+            "floating-bottom-left-module",
+            "floating-bottom-left-promo",
+            "bottom-left-floating-tab",
+            "floating-promo-bubble"
           ]
         }
       ]
@@ -788,48 +1119,36 @@
     "section-seam": {
       "families": [
         {
-          "key": "pure-whitespace",
-          "label": "Pure Whitespace",
-          "description": "Sections are separated entirely by generous vertical whitespace without any visible lines or background color changes.",
+          "key": "whitespace-only",
+          "label": "Whitespace Only",
+          "description": "Sections are separated purely by generous vertical empty space without lines or background changes.",
           "values": [
             "whitespace-divider",
-            "whitespace-seam",
             "generous-whitespace-dividers"
           ]
         },
         {
-          "key": "hard-edge-transitions",
-          "label": "Hard Edge Transitions",
-          "description": "Sections transition abruptly into one another with straight horizontal cuts, often using contrasting full-bleed colors or images.",
+          "key": "hard-edges",
+          "label": "Hard Edges",
+          "description": "Sections transition abruptly with straight horizontal lines, contrasting full-bleed colors, or flush imagery.",
           "values": [
-            "flush-edge-to-edge",
-            "flush-color-transitions",
-            "hard-color-edge",
-            "straight-cut",
-            "hard-edge-color-breaks",
             "straight-cut-color-blocks",
-            "hard-edge-color-contrast",
-            "straight-cut-edges"
+            "hard-edge-color-breaks",
+            "flush-edge-to-edge",
+            "hard-color-edge",
+            "straight-cut"
           ]
         },
         {
-          "key": "whitespace-and-blocks",
-          "label": "Whitespace and Blocks",
-          "description": "Sections transition using a combination of generous whitespace and abrupt changes to full-width colored backgrounds or images.",
+          "key": "mixed-transitions",
+          "label": "Mixed Transitions",
+          "description": "The design uses a combination of generous whitespace and abrupt edges from full-bleed images, colors, or thin rules.",
           "values": [
             "whitespace-and-color-blocks",
             "whitespace-and-bleed-images",
-            "whitespace-and-flush-images",
-            "hard-edge-to-whitespace",
-            "whitespace-and-image-bleed"
-          ]
-        },
-        {
-          "key": "whitespace-and-lines",
-          "label": "Whitespace and Lines",
-          "description": "Sections are divided by generous vertical whitespace punctuated by thin horizontal lines.",
-          "values": [
-            "whitespace-and-rules"
+            "whitespace-and-rules",
+            "whitespace-and-image-bleed",
+            "hard-edge-to-whitespace"
           ]
         }
       ]
@@ -839,29 +1158,30 @@
         {
           "key": "no-social-proof",
           "label": "No Social Proof",
-          "description": "The design intentionally omits any form of social proof, such as ratings, reviews, or user-generated content.",
+          "description": "No ratings, reviews, or other social proof indicators are displayed to the shopper.",
           "values": [
+            "zero-social-proof",
             "no-visible-social-proof",
-            "zero-social-proof"
+            "none-visible"
           ]
         },
         {
-          "key": "card-star-ratings",
-          "label": "Card-Level Star Ratings",
-          "description": "Social proof is primarily displayed as aggregate star ratings and review counts directly on product cards in grids or carousels.",
+          "key": "card-level-ratings",
+          "label": "Card-Level Ratings",
+          "description": "Star ratings and review counts are integrated directly onto product cards in grids and carousels.",
           "values": [
             "card-level-star-ratings",
-            "persistent-star-ratings",
-            "product-card-star-ratings",
+            "ratings-on-all-cards",
             "star-ratings-on-cards",
             "occasional-card-star-ratings",
-            "ratings-on-all-cards"
+            "persistent-star-ratings",
+            "product-card-star-ratings"
           ]
         },
         {
           "key": "badges-only",
           "label": "Badges Only",
-          "description": "Social proof relies solely on text or graphical badges like 'Best Seller' or awards rather than user ratings or reviews.",
+          "description": "Social proof is limited to product badges like 'Best Seller' or awards, without displaying customer ratings.",
           "values": [
             "product-badges-only",
             "product-card-badges",
@@ -869,34 +1189,91 @@
           ]
         },
         {
-          "key": "multi-format-high-density",
-          "label": "High-Density Multi-Format",
-          "description": "The page features a rich mix of social proof formats, including user-generated content, press logos, videos, or AI summaries.",
+          "key": "title-level-ratings",
+          "label": "Title-Level Ratings",
+          "description": "Star ratings are placed prominently near the product title, often paired with a full review section at the bottom of the page.",
           "values": [
-            "high-density-mixed-media",
-            "high-with-ai-summary",
-            "multi-format-high-density",
-            "multi-format-social-proof"
-          ]
-        },
-        {
-          "key": "pdp-review-sections",
-          "label": "Standard PDP Reviews",
-          "description": "Social proof is structured with summary star ratings near the product title and a detailed review section further down the page.",
-          "values": [
-            "comprehensive-review-section",
-            "hero-star-rating",
             "top-stars-bottom-reviews",
             "title-adjacent-star-rating",
+            "hero-star-rating",
             "title-stars-and-bottom-reviews"
           ]
         },
         {
-          "key": "other",
-          "label": "Other",
-          "description": "Other specific social proof decisions that do not fit the main patterns.",
+          "key": "dedicated-review-sections",
+          "label": "Dedicated Review Sections",
+          "description": "Social proof is presented in dedicated blocks, such as text review carousels, user-generated content galleries, or comprehensive review sections.",
           "values": [
-            "empty-review-prompt"
+            "comprehensive-review-section",
+            "empty-review-prompt",
+            "bottom-ugc-carousel",
+            "card-ratings-and-review-carousel",
+            "press-quote-carousel",
+            "single-review-text-carousel"
+          ]
+        },
+        {
+          "key": "high-density-multi-format",
+          "label": "High Density Multi-Format",
+          "description": "A high volume of mixed-media social proof is used, combining ratings, user-generated content, press logos, and detailed reviews.",
+          "values": [
+            "multi-format-high-density",
+            "multi-format-social-proof",
+            "high-density-mixed-media",
+            "high-with-ai-summary"
+          ]
+        }
+      ]
+    },
+    "sticky-buy-behavior": {
+      "families": [
+        {
+          "key": "top-sticky-bar",
+          "label": "Top Sticky Bar",
+          "description": "A persistent bar containing purchasing options and product details sticks to the top of the screen when the user scrolls past the main buy box.",
+          "values": [
+            "top-anchored-sticky-bar",
+            "sticky-top-buy-bar"
+          ]
+        },
+        {
+          "key": "bottom-sticky-bar",
+          "label": "Bottom Sticky Bar",
+          "description": "A persistent bar containing purchasing options and product details remains fixed to the bottom of the screen.",
+          "values": [
+            "bottom-sticky-buy-bar",
+            "bottom-anchored-buy-bar",
+            "bottom-anchored-sticky-bar"
+          ]
+        }
+      ]
+    },
+    "sub-category-navigation": {
+      "families": [
+        {
+          "key": "horizontal-text-pills",
+          "label": "Horizontal Text or Pills",
+          "description": "Sub-categories are presented as a compact, horizontally scrollable row of text links or pill buttons.",
+          "values": [
+            "horizontal-scrolling-outlined-pills",
+            "horizontal-scrolling-pills",
+            "horizontal-scrolling-text-links"
+          ]
+        },
+        {
+          "key": "horizontal-image-scroll",
+          "label": "Horizontal Image Scroll",
+          "description": "Sub-categories are presented as a horizontally scrollable row of image cards.",
+          "values": [
+            "horizontal-image-scroll"
+          ]
+        },
+        {
+          "key": "image-tile-grid",
+          "label": "Image Tile Grid",
+          "description": "Sub-categories are presented as a multi-row grid of image tiles.",
+          "values": [
+            "image-tile-grid"
           ]
         }
       ]
@@ -904,21 +1281,42 @@
     "trust-signal-placement": {
       "families": [
         {
-          "key": "text-below-cta",
-          "label": "Text Below CTA",
-          "description": "Trust signals, policies, and guarantees are presented as text or general information blocks immediately below the call to action.",
+          "key": "immediately-below-cta",
+          "label": "Immediately Below CTA",
+          "description": "Trust signals are placed directly underneath the primary add-to-cart button to reassure shoppers at the exact point of decision.",
           "values": [
+            "below-cta-icon-list",
             "below-add-to-cart",
             "text-below-cta",
-            "below-primary-cta"
+            "below-primary-cta",
+            "accordion-below-cta"
           ]
         },
         {
-          "key": "icons-below-cta",
-          "label": "Icons Below CTA",
-          "description": "Trust signals and guarantees are presented visually as a list of icons immediately below the call to action.",
+          "key": "below-buy-box",
+          "label": "Below Buy Box",
+          "description": "Trust signals are placed at the very bottom of the purchase column, providing reassurance after all product options and details.",
           "values": [
-            "below-cta-icon-list"
+            "below-buy-box-icon-list",
+            "icon-grid-below-buy-box"
+          ]
+        },
+        {
+          "key": "pre-footer",
+          "label": "Pre-Footer",
+          "description": "Trust signals are placed in a dedicated section just above the site footer, acting as a final reassurance before the page ends.",
+          "values": [
+            "pre-footer-icon-grid",
+            "pre-footer-icon-row",
+            "pre-footer-icon-stack"
+          ]
+        },
+        {
+          "key": "post-hero",
+          "label": "Post-Hero",
+          "description": "Trust signals are placed immediately below the hero section to establish trust early in the shopper's journey.",
+          "values": [
+            "post-hero-trust-bar"
           ]
         }
       ]
@@ -926,44 +1324,49 @@
     "type-voice": {
       "families": [
         {
+          "key": "all-sans-serif",
+          "label": "All Sans-Serif",
+          "description": "The design relies entirely on sans-serif typefaces for both display and body copy, creating a clean, modern, and uniform aesthetic.",
+          "values": [
+            "all-sans-serif",
+            "uniform-sans-serif",
+            "all-sans-serif-system",
+            "geometric-sans-serif",
+            "geometric-sans-serif-system",
+            "uniform-geometric-sans"
+          ]
+        },
+        {
           "key": "serif-display-sans-body",
           "label": "Serif Display, Sans Body",
-          "description": "A serif typeface is used for headings and titles, paired with a sans-serif for body copy and UI elements.",
+          "description": "A serif typeface is used for primary headings to add elegance or character, paired with a highly legible sans-serif for body copy and UI elements.",
           "values": [
+            "serif-heading-sans-body",
             "serif-display-sans-body",
             "sans-serif-with-serif-headers",
-            "serif-heading-sans-body",
+            "heavy-display-serif-headings",
             "heavy-serif-display-sans-body"
           ]
         },
         {
-          "key": "all-sans-serif",
-          "label": "All Sans-Serif",
-          "description": "Sans-serif typefaces are used consistently across all headings, body copy, and UI elements.",
-          "values": [
-            "geometric-sans-serif",
-            "all-sans-serif",
-            "uniform-sans-serif",
-            "sans-serif-utilitarian",
-            "all-sans-serif-system",
-            "geometric-sans-serif-system"
-          ]
-        },
-        {
-          "key": "condensed-sans-display",
-          "label": "Condensed Sans Display",
-          "description": "A bold or heavy condensed sans-serif is used for headings, contrasting with a standard sans-serif for body copy.",
+          "key": "stylized-sans-display",
+          "label": "Stylized Sans Display",
+          "description": "Headings use a highly stylized sans-serif, such as condensed, heavy, or rounded, contrasting with a standard, neutral sans-serif for body text.",
           "values": [
             "condensed-display-sans-body",
-            "condensed-sans-display"
+            "condensed-sans-display",
+            "heavy-display-sans-body",
+            "rounded-display-sans-body"
           ]
         },
         {
-          "key": "sans-display-serif-accents",
-          "label": "Sans Display, Serif Accents",
-          "description": "A sans-serif is used for primary headings, while a serif is used for secondary text or accents.",
+          "key": "mixed-accent-typography",
+          "label": "Mixed or Accent Typography",
+          "description": "The typographic system mixes classifications within headings or uses distinct accents like italicized serifs or monospace fonts for secondary details.",
           "values": [
-            "sans-serif-with-serif-accents"
+            "sans-serif-with-serif-accents",
+            "mixed-display-sans-body",
+            "sans-serif-with-monospace-details"
           ]
         }
       ]
@@ -971,31 +1374,57 @@
     "variant-selection-style": {
       "families": [
         {
-          "key": "swatches-only",
-          "label": "Swatches Only",
-          "description": "Variant selection relies entirely on visual swatches, such as colors or image thumbnails, without text buttons or dropdowns.",
+          "key": "visual-swatches",
+          "label": "Visual Swatches",
+          "description": "Shoppers select variants using visual indicators like color blocks or image thumbnails.",
           "values": [
             "circular-color-swatches",
-            "circular-image-swatches"
+            "circular-image-swatches",
+            "square-image-swatches",
+            "square-color-swatches"
           ]
         },
         {
-          "key": "swatches-and-buttons",
-          "label": "Swatches and Buttons",
-          "description": "Variant selection combines visual swatches for attributes like color with text-based buttons or pills for attributes like size.",
+          "key": "text-buttons",
+          "label": "Text Buttons",
+          "description": "Shoppers select variants by clicking on distinct buttons or pills containing text labels.",
+          "values": [
+            "outlined-pill-buttons",
+            "outlined-text-buttons",
+            "text-pill-buttons"
+          ]
+        },
+        {
+          "key": "dropdown-menus",
+          "label": "Dropdown Menus",
+          "description": "Shoppers select variants from standard dropdown menus.",
+          "values": [
+            "card-level-dropdown",
+            "card-level-dropdowns",
+            "dropdown-menus"
+          ]
+        },
+        {
+          "key": "mixed-inputs",
+          "label": "Mixed Inputs",
+          "description": "Shoppers use a combination of different input methods, such as swatches, buttons, and dropdowns, for different option types.",
           "values": [
             "swatches-and-pills",
+            "swatches-and-dropdown",
             "mixed-swatches-and-pills",
             "swatches-and-buttons",
-            "swatches-and-pill-buttons"
+            "swatches-and-pill-buttons",
+            "image-tiles-and-dropdown",
+            "dropdown-and-pills",
+            "circular-swatches-and-buttons"
           ]
         },
         {
-          "key": "tiles-and-dropdown",
-          "label": "Tiles and Dropdown",
-          "description": "Variant selection uses a combination of visual image tiles and standard dropdown menus.",
+          "key": "image-text-cards",
+          "label": "Image and Text Cards",
+          "description": "Shoppers select variants from a grid of rich cards that combine both an image and a text label.",
           "values": [
-            "image-tiles-and-dropdown"
+            "image-text-card-grid"
           ]
         }
       ]

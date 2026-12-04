@@ -1,6 +1,6 @@
 name: design-craft release
 
-# Publishes the open design-craft dataset/library and the Design Conversion MCP
+# Publishes the open design-craft dataset/library and the Conversion Design MCP
 # (spec 35). Cut a release by pushing a design-craft-v* tag after bumping both
 # package versions. design-craft goes first: the MCP depends on it, and
 # `pnpm publish` rewrites the MCP's `workspace:^` range to the real version.
@@ -33,10 +33,10 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build
-        run: pnpm --filter @avant-garde/design-craft --filter @avant-garde/design-conversion-mcp build
+        run: pnpm --filter @avant-garde/design-craft --filter @avant-garde/conversion-design-mcp build
 
       - name: Test
-        run: pnpm --filter @avant-garde/design-craft --filter @avant-garde/design-conversion-mcp test
+        run: pnpm --filter @avant-garde/design-craft --filter @avant-garde/conversion-design-mcp test
 
       - name: Publish design-craft
         working-directory: packages/design-craft
@@ -45,9 +45,16 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
           NPM_CONFIG_PROVENANCE: 'true'
 
-      - name: Publish design-conversion-mcp
-        working-directory: packages/design-conversion-mcp
+      - name: Publish conversion-design-mcp
+        working-directory: packages/conversion-design-mcp
         run: pnpm publish --access public --no-git-checks
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
           NPM_CONFIG_PROVENANCE: 'true'
+
+      # 0.2.0 renamed the MCP package. Idempotent; a failure here must not undo a good publish.
+      - name: Deprecate the pre-rename package name
+        continue-on-error: true
+        run: npm deprecate @avant-garde/design-conversion-mcp "Renamed to @avant-garde/conversion-design-mcp (same server, same tools)."
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

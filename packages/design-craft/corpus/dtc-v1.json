@@ -1,7 +1,7 @@
 {
   "name": "dtc-v1",
-  "version": "1",
-  "description": "P2 corpus candidates (spec 35). Category spread over 8 top-level categories. Every rationale is a draft pending human review; resolve with `design-craft corpus`.",
+  "version": 2,
+  "description": "P2 corpus (spec 35): DTC storefronts over 8 top-level categories, captured in waves (tags wave-YYYY-MM). Every rationale is a model-drafted draft pending human review; resolve with `design-craft corpus`.",
   "stores": [
     {
       "url": "https://www.allbirds.com",
@@ -21,7 +21,9 @@
           "url": "/products/mens-tree-runner-nz-medium-grey"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.gymshark.com",
@@ -41,7 +43,9 @@
           "url": "/products/gymshark-softsense-mid-rise-straight-leg-leggings-leggings-black-aw26"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.outdoorvoices.com",
@@ -61,7 +65,9 @@
           "url": "/products/gloss-puffer-moonlight"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.kotn.com",
@@ -81,7 +87,9 @@
           "url": "/products/ankle-sock-in-white"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.taylorstitch.com",
@@ -101,7 +109,9 @@
           "url": "/products/corp-jacket-in-heather-olive-wool-2611"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.buckmason.com",
@@ -121,7 +131,9 @@
           "url": "/products/longshore-navy-japanese-sateen-cargo-pant"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.vuoriclothing.com",
@@ -141,7 +153,9 @@
           "url": "/products/womens-taika-snow-bib-french-roast"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.tentree.com",
@@ -161,7 +175,9 @@
           "url": "/products/skyline-vest-ashwood"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.bombas.com",
@@ -181,7 +197,9 @@
           "url": "/products/womens-gripper-slipper-bootie-sherpa-lined"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.rothys.com",
@@ -201,7 +219,9 @@
           "url": "/products/womens-penny-clog-revelvet-portobello"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.cariuma.com",
@@ -214,7 +234,8 @@
         }
       ],
       "tags": [
-        "needs-pages"
+        "needs-pages",
+        "wave-2026-11"
       ]
     },
     {
@@ -235,7 +256,9 @@
           "url": "/products/black-compressive-high-rise-legging"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.pangaia.com",
@@ -255,7 +278,9 @@
           "url": "/products/womens-cashmere-and-merino-wool-blend-zip-up-hoodie-soft-void"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.chubbiesshorts.com",
@@ -275,7 +300,9 @@
           "url": "/products/the-khakinators-everywear-pant-1"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.wearpact.com",
@@ -288,7 +315,8 @@
         }
       ],
       "tags": [
-        "needs-pages"
+        "needs-pages",
+        "wave-2026-11"
       ]
     },
     {
@@ -309,7 +337,9 @@
           "url": "/products/a1219u-alo-sherpa-sunset-sneaker-mule-rich-chestnut-ivory"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.skims.com",
@@ -329,7 +359,9 @@
           "url": "/products/skims-ultimate-teardrop-push-up-bra-clay"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.knix.com",
@@ -349,7 +381,9 @@
           "url": "/products/essential-no-show-boyshort"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.thursdayboots.com",
@@ -369,7 +403,9 @@
           "url": "/products/mens-commuter-messenger-bag-old-english"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.nisolo.com",
@@ -389,7 +425,9 @@
           "url": "/products/cara-chelsea-boot-black"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.glossier.com",
@@ -409,7 +447,9 @@
           "url": "/products/glossier-you"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.kyliecosmetics.com",
@@ -429,7 +469,9 @@
           "url": "/products/creme-lipstick"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.colourpop.com",
@@ -449,7 +491,9 @@
           "url": "/products/pokemon-x-colourpop-eeveelution-collection"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.rarebeauty.com",
@@ -469,7 +513,9 @@
           "url": "/products/soft-pinch-must-haves-set"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.summerfridays.com",
@@ -489,7 +535,9 @@
           "url": "/products/sunlit-vanilla-set"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.tower28beauty.com",
@@ -509,7 +557,9 @@
           "url": "/products/swipe-serum-concealer"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.meritbeauty.com",
@@ -529,7 +579,9 @@
           "url": "/products/flush-balm"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.iliabeauty.com",
@@ -549,7 +601,9 @@
           "url": "/products/multi-stick-cream-blush-stick-lip-cheek-tint"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.jonesroadbeauty.com",
@@ -569,7 +623,9 @@
           "url": "/products/the-lip-trio"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.kosas.com",
@@ -589,7 +645,9 @@
           "url": "/products/air-brow-tinted"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.saiehello.com",
@@ -609,7 +667,9 @@
           "url": "/products/glowy-super-gel-luminizer"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.necessaire.com",
@@ -629,7 +689,9 @@
           "url": "/products/the-body-retinol"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.theouai.com",
@@ -649,7 +711,9 @@
           "url": "/products/detox-shampoo"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.glowrecipe.com",
@@ -669,7 +733,9 @@
           "url": "/products/the-roll-bag"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.mytopicals.com",
@@ -689,7 +755,9 @@
           "url": "/products/faded-under-eye-masks-dark-mode"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://starface.world",
@@ -709,7 +777,9 @@
           "url": "/products/big-hello-kitty-mystery-compact"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.brooklinen.com",
@@ -729,7 +799,9 @@
           "url": "/products/classic-core-sheet-set"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.parachutehome.com",
@@ -749,7 +821,9 @@
           "url": "/products/classic-turkish-cotton-towels-white"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.fromourplace.com",
@@ -769,7 +843,9 @@
           "url": "/products/titanium-pro-cookware-set"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.greatjonesgoods.com",
@@ -789,7 +865,9 @@
           "url": "/products/the-dutchess"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.carawayhome.com",
@@ -809,7 +887,9 @@
           "url": "/products/coffee-maker"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.misen.com",
@@ -829,7 +909,9 @@
           "url": "/products/misenware-18-piece-mixed-red"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.burrow.com",
@@ -849,7 +931,9 @@
           "url": "/products/listo-dining-table"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.floydhome.com",
@@ -869,7 +953,9 @@
           "url": "/products/the-bed-frame"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.bollandbranch.com",
@@ -889,7 +975,9 @@
           "url": "/products/signature-fitted-crib-sheet"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.coyuchi.com",
@@ -909,7 +997,9 @@
           "url": "/products/the-marin-rem-mattress"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.ruggable.com",
@@ -929,7 +1019,9 @@
           "url": "/products/spot-cleaner"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.thesill.com",
@@ -949,7 +1041,9 @@
           "url": "/products/orchid-plant-subscription"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.hellotushy.com",
@@ -969,7 +1063,9 @@
           "url": "/products/classic-dual-nozzle-bidet-attachment"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://graza.co",
@@ -989,7 +1085,9 @@
           "url": "/products/duo-glass"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.omsom.com",
@@ -1002,7 +1100,8 @@
         }
       ],
       "tags": [
-        "needs-pages"
+        "needs-pages",
+        "wave-2026-11"
       ]
     },
     {
@@ -1023,7 +1122,9 @@
           "url": "/products/smoked-salmon-with-flybyjing-sichuan-chili-crisp"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://brightland.co",
@@ -1043,7 +1144,9 @@
           "url": "/products/awake"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.magicspoon.com",
@@ -1063,7 +1166,9 @@
           "url": "/products/custom-mixed-bundle-6-box"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.drinkolipop.com",
@@ -1083,7 +1188,9 @@
           "url": "/products/pomegranate-sparkle"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.drinkpoppi.com",
@@ -1103,7 +1210,9 @@
           "url": "/products/cranberry-fizz"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.liquiddeath.com",
@@ -1123,7 +1232,9 @@
           "url": "/products/scary-strawberry"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.athleticbrewing.com",
@@ -1143,7 +1254,9 @@
           "url": "/products/athletic-lite-lime-salt"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.flybyjing.com",
@@ -1163,7 +1276,9 @@
           "url": "/products/sichuan-flavor-set"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.sietefoods.com",
@@ -1176,7 +1291,8 @@
         }
       ],
       "tags": [
-        "needs-pages"
+        "needs-pages",
+        "wave-2026-11"
       ]
     },
     {
@@ -1197,7 +1313,9 @@
           "url": "/products/recess-mood-pink-lemonade"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.ritual.com",
@@ -1217,7 +1335,9 @@
           "url": "/products/synbiotic-plus-for-gut-health"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.therabody.com",
@@ -1237,7 +1357,9 @@
           "url": "/products/theragun-prime-plus"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://lunya.co",
@@ -1257,7 +1379,9 @@
           "url": "/products/womens-organic-pima-button-down-ankle-pant-winter-berry-stripe"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.getquip.com",
@@ -1277,7 +1401,9 @@
           "url": "/products/air-quip-ultra-lite-sonic-electric-toothbrush"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.drinkag1.com",
@@ -1297,7 +1423,9 @@
           "url": "/products/ag1-pro-travel-packs"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.mejuri.com",
@@ -1317,7 +1445,9 @@
           "url": "/products/tube-huggie-hoops"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.catbirdnyc.com",
@@ -1334,7 +1464,8 @@
         }
       ],
       "tags": [
-        "needs-pages"
+        "needs-pages",
+        "wave-2026-11"
       ]
     },
     {
@@ -1355,7 +1486,9 @@
           "url": "/products/foldaway-travel-tote-cherry-red"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.bellroy.com",
@@ -1375,7 +1508,9 @@
           "url": "/products/laneway-tote"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.dagnedover.com",
@@ -1392,7 +1527,8 @@
         }
       ],
       "tags": [
-        "needs-pages"
+        "needs-pages",
+        "wave-2026-11"
       ]
     },
     {
@@ -1414,7 +1550,8 @@
         }
       ],
       "tags": [
-        "shopify"
+        "shopify",
+        "wave-2026-11"
       ]
     },
     {
@@ -1435,7 +1572,9 @@
           "url": "/products/standard-baggu-silver-metallic-polka-dot"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.stanley1913.com",
@@ -1455,7 +1594,9 @@
           "url": "/products/quencher-protour-flipstraw-tumbler"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.wildone.com",
@@ -1475,7 +1616,9 @@
           "url": "/products/poop-bag-carrier"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.fablepets.com",
@@ -1495,7 +1638,9 @@
           "url": "/products/best-selling-rest-set"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.maxbone.com",
@@ -1515,7 +1660,9 @@
           "url": "/products/ocean-wf-salmon"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.cotopaxi.com",
@@ -1535,7 +1682,9 @@
           "url": "/products/cubo-expandable-packing-cube-set"
         }
       ],
-      "tags": []
+      "tags": [
+        "wave-2026-11"
+      ]
     },
     {
       "url": "https://www.yeti.com",
@@ -1548,7 +1697,2496 @@
         }
       ],
       "tags": [
-        "needs-pages"
+        "needs-pages",
+        "wave-2026-11"
+      ]
+    },
+    {
+      "url": "https://www.marinelayer.com",
+      "category": "apparel",
+      "rationale": "Wave 2 (2026-12) candidate: established apparel DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/guys-new"
+        },
+        {
+          "type": "product",
+          "url": "/products/ml-take-back-bag-1"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.publicrec.com",
+      "category": "apparel",
+      "rationale": "Wave 2 (2026-12) candidate: established apparel DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/womens-select-sale"
+        },
+        {
+          "type": "product",
+          "url": "/products/mens-nobull-tee-charcoal"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.trueclassictees.com",
+      "category": "apparel",
+      "rationale": "Wave 2 (2026-12) candidate: established apparel DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/short-sleeves-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/heavyweight-crew-10-pack"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.richer-poorer.com",
+      "category": "apparel",
+      "rationale": "Wave 2 (2026-12) candidate: established apparel DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/richer-poorer-best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/womens-relaxed-crop-tee-pigment-dye-jersey-mole"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.negativeunderwear.com",
+      "category": "apparel",
+      "rationale": "Wave 2 (2026-12) candidate: established apparel DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/velvet-sieve-thong"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.fentybeauty.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-lip"
+        },
+        {
+          "type": "product",
+          "url": "/products/thicc-n-smooth-rich-peptide-eye-cream"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.milkmakeup.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-dress-code-custom-set"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        }
+      ],
+      "tags": [
+        "wave-2026-12",
+        "shopify"
+      ]
+    },
+    {
+      "url": "https://www.briogeohair.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/don-t-despair-repair-deep-conditioning-mask"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.olaplex.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-products"
+        },
+        {
+          "type": "product",
+          "url": "/products/olaplex-n4-bond-maintenance-strengthening-shampoo-liter"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.kulfibeauty.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/bestsellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/main-match-concealer"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.westman-atelier.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/liquid-super-loaded-tinted-highlight-peau-de-rose"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.herbivorebotanicals.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/plant-powered-clinically-effective-skincare"
+        },
+        {
+          "type": "product",
+          "url": "/products/firm-renew-skincare-set-1"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.beekman1802.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/milk-rx-body-crepe-smoothing-cream"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.drsquatch.com",
+      "category": "beauty",
+      "rationale": "Wave 2 (2026-12) candidate: established beauty DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/new"
+        },
+        {
+          "type": "product",
+          "url": "/products/sands-of-arrakis-3-pack"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.snowehome.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/sheet-set"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.materialkitchen.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-mk-free-board"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.hedleyandbennett.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-aprons"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-essential-apron-denver"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.madeincookware.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/bakeware-set"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.sundays-company.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/building-block-cabinet-3-drawer-wide-pale-oak"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.schoolhouse.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/perkins-hook"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.bearaby.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-napper"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.buffy.co",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/eucalyptus-cover"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.avocadogreenmattress.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/mattresses"
+        },
+        {
+          "type": "product",
+          "url": "/products/green-natural-organic-mattress"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.otherland.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop"
+        },
+        {
+          "type": "product",
+          "url": "/products/cinnamon-musk"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.boysmells.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/exploratory-set"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.homesick.com",
+      "category": "home",
+      "rationale": "Wave 2 (2026-12) candidate: established home DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/angry-orchard-get-angry-candle"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.deathwishcoffee.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/valhalla-java-odinforce-blend"
+        },
+        {
+          "type": "product",
+          "url": "/products/death-wish-instant-coffee-1"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.drinkpartake.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/beers"
+        },
+        {
+          "type": "product",
+          "url": "/products/build-your-box-ca"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.drinkghia.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-of-the-spirit-none-of-the-booze"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-discovery-set"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.mudwtr.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop"
+        },
+        {
+          "type": "product",
+          "url": "/products/coffee-starter-kit"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.bonescoffee.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/highland-grog-by-bones-coffee-company"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.onyxcoffeelab.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/equipment"
+        },
+        {
+          "type": "product",
+          "url": "/products/monarch"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://shop.momofuku.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/sauces"
+        },
+        {
+          "type": "product",
+          "url": "/products/bestseller-pack"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.diasporaco.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/anamalai-nutmeg"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.kettleandfire.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/a/collections/products"
+        },
+        {
+          "type": "product",
+          "url": "/products/grass-fed-beef-bone-broth"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.chamberlaincoffee.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/browse-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/vanilla-matcha-green-tea-powder"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.health-ade.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/health-ade-bundle-stay"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.kineuphorics.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/cans"
+        },
+        {
+          "type": "product",
+          "url": "/products/current-affair"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.drinkspindrift.com",
+      "category": "food-bev",
+      "rationale": "Wave 2 (2026-12) candidate: established food-bev DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/dak-pak"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.analuisa.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/bestsellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/small-hoop-earrings-cyrus-mini"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.puravidabracelets.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/mens-jewelry"
+        },
+        {
+          "type": "product",
+          "url": "/products/pura-vida-ornaments"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.ringconcierge.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/mens-accessories"
+        },
+        {
+          "type": "product",
+          "url": "/products/lab-grown-diamond-studs"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.felixgray.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/bestsellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/nash-plano"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.peakdesign.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/wallets"
+        },
+        {
+          "type": "product",
+          "url": "/products/roller-lite"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.nomadgoods.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/wallets"
+        },
+        {
+          "type": "product",
+          "url": "/products/leather-mag-wallet-with-find-my-tracking-black-camino-leather"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.rains.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/new-arrivals"
+        },
+        {
+          "type": "product",
+          "url": "/products/passport-holder"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.herschel.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/new-expecting-parents"
+        },
+        {
+          "type": "product",
+          "url": "/products/herschel-heritage%E2%84%A2-hardshell-pro-large-carry-on"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.mvmt.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/mens-watches"
+        },
+        {
+          "type": "product",
+          "url": "/products/havoc-chrono-rebel-green-44mm-28000199"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.monos.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/wallets"
+        },
+        {
+          "type": "product",
+          "url": "/products/packing-cubes"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.beistravel.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-weekender-in-atlas-pink"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.tourparavel.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-luggage"
+        },
+        {
+          "type": "product",
+          "url": "/products/signature-canvas-tote-bag-beige"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.quayaustralia.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-sunnies"
+        },
+        {
+          "type": "product",
+          "url": "/products/vibe-check-slope"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.knockaround.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/mens-sunglasses"
+        },
+        {
+          "type": "product",
+          "url": "/products/slingshots"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.goodr.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-styles"
+        },
+        {
+          "type": "product",
+          "url": "/products/its-all-gravy"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.shinola.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/mens"
+        },
+        {
+          "type": "product",
+          "url": "/products/shinola-chess-set"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.ugmonk.com",
+      "category": "accessories",
+      "rationale": "Wave 2 (2026-12) candidate: established accessories DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers-black-friday"
+        },
+        {
+          "type": "product",
+          "url": "/products/analog-starter-kit"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.moonjuice.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/supercell"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.hyperice.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/normatec-elite-heat-legs"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.lovewellness.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/bye-bye-bloat"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.cymbiotika.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/en-us/collections/supplements-shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/en-us/products/creatine"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.bloomnu.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/clear-protein"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.ora.organic",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/womens-health"
+        },
+        {
+          "type": "product",
+          "url": "/products/creatine-powder"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.arrae.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/hair-protein"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.livemomentous.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/creatine-monohydrate"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.transparentlabs.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/bestsellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/protein-creatine-bundle"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.ghostlifestyle.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/supplements"
+        },
+        {
+          "type": "product",
+          "url": "/products/ghost-whey-x-trix-trix-cereal-milk"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.drinkhydrant.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-mixes"
+        },
+        {
+          "type": "product",
+          "url": "/products/fixed-price"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.drinklmnt.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/salt"
+        },
+        {
+          "type": "product",
+          "url": "/products/lmnt-insider-bundle"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.curehydration.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/hydrating-electrolyte-mix-berry-pomegranate"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.plantpeople.co",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/shipinsure"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.myeq.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-now"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-holiday-minis-kit"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.mantasleep.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/manta-sleep-masks"
+        },
+        {
+          "type": "product",
+          "url": "/products/manta-sleep-mask-sound"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.loopearplugs.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/halo"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.perelelhealth.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/conception-support-regimen"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.thisisneeded.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all-products"
+        },
+        {
+          "type": "product",
+          "url": "/products/the-complete-plan"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.frida.com",
+      "category": "wellness",
+      "rationale": "Wave 2 (2026-12) candidate: established wellness DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-products"
+        },
+        {
+          "type": "product",
+          "url": "/products/nosefrida"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.earthrated.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/peepads"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.zestypaws.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/calming-diffuser-starter-kit-for-dogs"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.petfinn.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/plaque-patrol-dental-chews-large"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.nativepet.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/allergy-immunity-chews"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.honestpaws.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/probiotics-for-dogs"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.pupford.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/supplements"
+        },
+        {
+          "type": "product",
+          "url": "/products/moonball"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.diggs.pet",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/passenger-travel-carrier"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.ruffwear.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/new-dog-gear"
+        },
+        {
+          "type": "product",
+          "url": "/products/front-range-everyday-dog-harness"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.maxandneo.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/supplements-treats"
+        },
+        {
+          "type": "product",
+          "url": "/products/100-pack-mixed-color-single-size-extra-small-neo-collars"
+        }
+      ],
+      "tags": [
+        "wave-2026-12",
+        "shopify"
+      ]
+    },
+    {
+      "url": "https://www.paw.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/best-sellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/pupchill-cooling-waterproof-blanket-arctic-grey"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.openfarmpet.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/freshly-crafted-meatballs-for-dogs"
+        },
+        {
+          "type": "product",
+          "url": "/products/wild-caught-salmon-ancient-grains-dry-dog-food"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.tuftandpaw.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/really-great-cat-litter"
+        },
+        {
+          "type": "product",
+          "url": "/products/really-great-cat-litter"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.boccesbakery.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/super-froyo-bundle"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.foundmyanimal.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-leashes"
+        },
+        {
+          "type": "product",
+          "url": "/products/dark-tan-rope-dog-leash-adjustable"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.modkat.com",
+      "category": "pets",
+      "rationale": "Wave 2 (2026-12) candidate: established pets DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/replacement-parts"
+        },
+        {
+          "type": "product",
+          "url": "/products/flip-litter-box"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.bioliteenergy.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/range-300"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.rumpl.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/original-puffy-blanket-final-switchback"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.topodesigns.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-bags-accessories"
+        },
+        {
+          "type": "product",
+          "url": "/products/mt-west-ranch-jacket-mens-beetle"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.kleankanteen.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/whats-new"
+        },
+        {
+          "type": "product",
+          "url": "/products/bring-your-own-party-kit-lowball-tumblers-and-cocktail-shakers"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.kammok.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/vehicle-awnings"
+        },
+        {
+          "type": "product",
+          "url": "/products/crosswing-instant-car-awning"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.eaglesnestoutfittersinc.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-products"
+        },
+        {
+          "type": "product",
+          "url": "/products/parklite-hammock-chair-stand"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.nemoequipment.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-mens-sleeping-bags"
+        },
+        {
+          "type": "product",
+          "url": "/products/nemo-trucker-hat"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.bigagnes.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/new-arrivals"
+        },
+        {
+          "type": "product",
+          "url": "/products/rapide-sl-insulated"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.orukayak.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/replacementparts"
+        },
+        {
+          "type": "product",
+          "url": "/products/lake"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.hyperlitemountaingear.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/pack-attachments"
+        },
+        {
+          "type": "product",
+          "url": "/products/crosspeak-1"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.outdoorresearch.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/new-arrivals"
+        },
+        {
+          "type": "product",
+          "url": "/products/mens-skytour-lt-jacket-322758"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.darntough.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-socks"
+        },
+        {
+          "type": "product",
+          "url": "/products/mens-limited-edition-hiker-micro-crew-midweight-hiking-socks"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.howlerbros.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/hb-trade-shirt-anthracite"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.freeflyapparel.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/bestsellers"
+        },
+        {
+          "type": "product",
+          "url": "/products/mens-thermowind-jacket-vintage-camo-oil-green"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.gerbergear.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/new-arrivals"
+        },
+        {
+          "type": "product",
+          "url": "/products/fastball-black-30-001612"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.goalzero.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all-products"
+        },
+        {
+          "type": "product",
+          "url": "/products/lighthouse-600-lantern-usb-power-hub"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.hest.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/foamy-camp-chair"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.kelty.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/shop-all"
+        },
+        {
+          "type": "product",
+          "url": "/products/1-man-field-tent-usa"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.seatosummit.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/winter-sale"
+        },
+        {
+          "type": "product",
+          "url": "/products/ether-light-xr-pro-insulated-air-sleeping-pad"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.brumate.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/drinkware-replacement-parts"
+        },
+        {
+          "type": "product",
+          "url": "/products/paragon-hydration-system"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.boteboard.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/attachments"
+        },
+        {
+          "type": "product",
+          "url": "/products/breeze-gatorshell-paddle-board"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
+      ]
+    },
+    {
+      "url": "https://www.nocsprovisions.com",
+      "category": "outdoor",
+      "rationale": "Wave 2 (2026-12) candidate: established outdoor DTC storefront, chosen for category coverage. Model-drafted; pending human review.",
+      "pages": [
+        {
+          "type": "home",
+          "url": "/"
+        },
+        {
+          "type": "collection",
+          "url": "/collections/all"
+        },
+        {
+          "type": "product",
+          "url": "/products/standard-issue-8x25-waterproof-binoculars"
+        }
+      ],
+      "tags": [
+        "wave-2026-12"
       ]
     }
   ]

@@ -57,10 +57,18 @@ design-craft benchmarks --vocab vocabulary.json --labels labels.jsonl --taxonomy
 # 6. Inspect (M1 criteria, stage coverage, emergence), then export the open dataset (no pixels).
 design-craft report --vocab vocabulary.json --labels labels.jsonl
 design-craft dataset --labels labels.jsonl --vocab vocabulary.json --out release/ --taxonomy taxonomy.json [--season …]
+
+# 7. The atlas: the dataset as linked Markdown, structured by the ontology (stage → axis → decision →
+#    treatment → storefronts), with a page per storefront and per category. Derived: never hand-edit.
+design-craft atlas --vocab vocabulary.json --labels labels.jsonl --taxonomy taxonomy.json \
+  --benchmarks benchmarks.json --corpus corpus.json --out atlas/ --dataset-path ../corpus/dtc-v1
 ```
 
+**Browse it:** [`atlas/`](atlas/README.md) is the dataset rendered for people: every storefront, every
+treatment and the brands that use it, and each category's conventions by device.
+
 The conversion layer (`conversion.ts`) maps every axis to a purchase-path stage and lever, builds
-the benchmarks, and ranks strokes (`suggestStrokes`). `@avant-garde/design-conversion-mcp` serves it
+the benchmarks, and ranks strokes (`suggestStrokes`). `@avant-garde/conversion-design-mcp` serves it
 over MCP.
 
 `label` is resumable: it skips captures already present in `--out` (by sha256).

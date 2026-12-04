@@ -80,6 +80,8 @@ export const CONVERSION_LENS: Record<string, ConversionRole> = {
   "sticky-buy-behavior": { stage: "commitment", lever: "friction", job: "Is the way to buy still within reach after the shopper scrolls into the detail?" },
   "sub-category-navigation": { stage: "orientation", lever: "friction", job: "Can a shopper move between neighbouring categories without going back to the menu?" },
   "promotional-overlay": { stage: "attention", lever: "motivation", job: "Does an interrupting offer earn its interruption, and is it easy to dismiss?" },
+  // Recognized on wave 2 (2026-12-04).
+  "cart-cross-sell": { stage: "basket", lever: "value", job: "Does the cart suggest a relevant addition without slowing the way to checkout?" },
 };
 
 export function conversionRole(axis: string): ConversionRole | null {

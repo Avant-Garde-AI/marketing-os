@@ -18,7 +18,7 @@
  * Every step is resumable: `label` skips captures already labeled (by sha256),
  * and `debrand` is idempotent because support is a set of brands.
  */
-import { appendFile, mkdir, readFile, writeFile } from "node:fs/promises";
+import { appendFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { parseArgs } from "node:util";
@@ -28,7 +28,7 @@ import { debrand } from "./debrand.js";
 import { labelCapture, LabelParseError, type Capture } from "./labeler.js";
 import { emptyVocabulary, recognizedEmergentAxes, vocabularySchema, vocabularyStats, admittedAxes, admittedValues, type Vocabulary } from "./vocabulary.js";
 
-const USAGE = `design-craft <corpus|capture|label|debrand|merge-axes|merge|vocab|report|benchmarks|dataset> [options]  (see spec/35-DESIGN-CRAFT-MODELS.md)`;
+const USAGE = `design-craft <corpus|capture|label|debrand|merge-axes|merge|vocab|report|benchmarks|dataset|atlas> [options]  (see spec/35-DESIGN-CRAFT-MODELS.md)`;
 
 async function loadVocab(p: string): Promise<Vocabulary> {
   if (!existsSync(p)) return emptyVocabulary();
@@ -61,6 +61,8 @@ async function main(argv: string[]) {
       "base-url": { type: "string" },
       model: { type: "string" },
       viewports: { type: "string", default: "desktop,mobile" },
+      benchmarks: { type: "string" },
+      "dataset-path": { type: "string" },
       "first-screen": { type: "boolean", default: false },
       concurrency: { type: "string", default: "3" },
       name: { type: "string", default: "dtc-craft-labels" },
@@ -367,6 +369,30 @@ async function main(argv: string[]) {
       const taxonomy = a.taxonomy ? JSON.parse(await readFile(a.taxonomy, "utf8")) : undefined;
       await writeFile(path.join(out, "DATASHEET.md"), datasheet(records, v, { name: a.name!, version: a.version!, ...(taxonomy ? { taxonomy } : {}), ...(a.season ? { season: a.season } : {}) }));
       console.log(`wrote ${records.length} labels + vocabulary + datasheet to ${out}`);
+      return;
+    }
+
+    case "atlas": {
+      // Render the dataset as linked Markdown, structured by the ontology. Derived: never hand-edit.
+      const { buildAtlas } = await import("./atlas.js");
+      const v = await loadVocab(a.vocab!);
+      const labels = parseJsonl(await readFile(need(a.labels, "labels"), "utf8"));
+      const taxonomy = JSON.parse(await readFile(need(a.taxonomy, "taxonomy"), "utf8"));
+      const benchmarks = JSON.parse(await readFile(need(a.benchmarks, "benchmarks"), "utf8"));
+      const rationale: Record<string, string> = {};
+      if (a.corpus) {
+        const { brandKey } = await import("./vocabulary.js");
+        for (const f of a.corpus.split(",")) for (const s of JSON.parse(await readFile(f, "utf8")).stores ?? []) rationale[brandKey(s.url)] = s.rationale;
+      }
+      const out = need(a.out, "out");
+      const { files, findings } = buildAtlas({ vocabulary: v, labels, taxonomy, benchmarks, rationale, ...(a["dataset-path"] ? { datasetPath: a["dataset-path"] } : {}) });
+      await rm(out, { recursive: true, force: true });
+      for (const [rel, body] of files) {
+        await mkdir(path.dirname(path.join(out, rel)), { recursive: true });
+        await writeFile(path.join(out, rel), body);
+      }
+      await writeFile(path.join(out, "findings.json"), JSON.stringify(findings, null, 2) + "\n");
+      console.log(`atlas: ${files.size} pages, ${findings.length} findings → ${out}`);
       return;
     }
 

@@ -52,7 +52,7 @@ importers:
         specifier: ^1.6.0
         version: 1.6.1(@types/node@22.19.15)
 
-  packages/design-conversion-mcp:
+  packages/conversion-design-mcp:
     dependencies:
       '@avant-garde/design-craft':
         specifier: workspace:^

@@ -1,0 +1,1761 @@
+{
+  "reviewedAt": "2026-12-04",
+  "reason": "Wave 2 (2026-12): the labeler chose a desktop link-layout value for a collapsed mobile header (hamburger + utility icons). Spot-checked against the capture; reviewed 2026-12-04.",
+  "corrections": [
+    {
+      "captureSha256": "a4e8e0445ec17645185462af540b1c1da5496b293695a1f825839a5bb18b3b5f",
+      "brand": "negativeunderwear.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "bb49f2f88bd6841a5b8efc392b171ec4b8d113a1a3b10ebd33612e6d3fd6317a",
+      "brand": "kulfibeauty.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4de49578e21f6e97b711ea36077ed86a17d92693133cdcbe6988cfb135036578",
+      "brand": "kulfibeauty.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "b0bb65e7356c662ac9a3fa3bccacddac0b85b86b2176f6c3953b6133afcb7a0b",
+      "brand": "kulfibeauty.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "70acabd76daa88727c7d2a672a16dc0c56789af9eac5d2ee3247d0f940dac9dc",
+      "brand": "snowehome.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1e34b7cb2ed457c9b357c7b39675ce18bf97374a323dd5036f22db36b30820d1",
+      "brand": "snowehome.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c6fff9402b6d11d5ba80d579962736ed592904df860df9db0e28e1bf9ccbb1a1",
+      "brand": "schoolhouse.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "874fbfb1891177cbb7dc9810b04cf2db85641ba607b873241e8b3721de46faa2",
+      "brand": "boysmells.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "752dff16d19b6edad3ff25e23c57cb7fb88519cbd5d5c755b5effee047563780",
+      "brand": "schoolhouse.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "bff97fc3b15d3713655a5a085f38dd7c8370223e43190b824b67aaa70615c2e7",
+      "brand": "schoolhouse.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "88bb6b6b243c9db5d0b3e8f54c37c2ecea3505cea1dfc13e0369929f3a65cae9",
+      "brand": "mudwtr.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "8ffc85fd38324b881ffb50c52d18a5d75d34333c7f62f2f377a84ad32403eddc",
+      "brand": "mudwtr.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4ab9c4fab24d041ff17068edc18d24f86649421fbb657197d15c52896ed66cca",
+      "brand": "kettleandfire.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "55bf300d81102f5a1a53df0383d535e1357fc8044bbbc82c3e4a738edbaf6cd3",
+      "brand": "mudwtr.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "894d3625825b1e098aeeb581bfbd2fe77671d0f441ba10d0ed6e9b05861361dc",
+      "brand": "analuisa.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "7816fb66bc70f59b161ff1e9a5245aac15211e2aa1be5cc588ac541caeb6c51f",
+      "brand": "kettleandfire.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "65720563b836ea24f3749620e1752a1803a2a6bf5559340aa75ec5dba19a2837",
+      "brand": "shinola.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e6eab0943c2bcfc6cdaea402d98933af7f60b38a181a27a4b7d2589ea841a863",
+      "brand": "shinola.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "3a140e42ed30d539869117a31a798cf8179c05e0fa80b548115d3fad44bf95e0",
+      "brand": "shinola.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "b437ab9509d9879b25d7e36d818525f435c73c2ea16c440b5d44603e691fe17c",
+      "brand": "transparentlabs.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "b87fc0aec4ad751f44f1be6bae1e6c74744a87af71513e705d5d4e03a36549de",
+      "brand": "transparentlabs.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "481789f97fb1383dec229f41c44665a78e1afa4bae4f464ac6cbbfffbd02e7e0",
+      "brand": "transparentlabs.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "35a7b3dc1e74d33a683f72945c11145f2c02d225394ae3c245b492e0850b1153",
+      "brand": "plantpeople.co",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a1ec0cfcf4e118e166808bc0fb7cc16a22052b68c4b4ba00e03529a173906a0e",
+      "brand": "plantpeople.co",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "3cb616fb06cdd358692e9d6bdbded5a87ee50cac9e38fe70f378b2a1ffcfa412",
+      "brand": "thisisneeded.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "dde299fe4320087e737edbe445f335b69ae37169cd1b86203f06b14657117203",
+      "brand": "plantpeople.co",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "444c16ff8bfa84f339a96e0a83bc7935a2e4eac3944c786bb0b0884cd255d36f",
+      "brand": "thisisneeded.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6072babdd2dc69fad1d817fd6e0d9421977aeb583385c93dcba247b3fa514e3b",
+      "brand": "nativepet.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "2112c549f5b73458e067a587738a9846b8f750671339d513aa2a7cbad0eba5f6",
+      "brand": "nativepet.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "7699511bc1cbd01b0d6444b5405b2ccde2726bdfe3bf62bb0f480a680c2d2402",
+      "brand": "nativepet.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d971e79e5466bf859a9d9ed84ccb0d596c3053ddb4e9862d573d7d3907add0d0",
+      "brand": "foundmyanimal.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "43e5750623b6c90fe568426ae830cc819b86c4f92a053405de1a2c0f322573cc",
+      "brand": "foundmyanimal.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "86b54708240d75ce7cf34b1616f0f281c5bccec2f62531893e8f5df390628b79",
+      "brand": "foundmyanimal.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d9d9277e816e3b08f1e773862a9f511275235bf6a0f67cc648155d7b538ed6da",
+      "brand": "kleankanteen.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "8f9ed230ebfd4aa51673166f4237e0ba45267cfb1e323d0123aabef28836096d",
+      "brand": "kleankanteen.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "76d39da540c7a45ce252e33e531149e2e1f0774281ea7541f17d9c79cdba46c3",
+      "brand": "orukayak.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6afd0a512693d3ce749e4926c8138e2aed7aa70dc336db218541ff9624185bb6",
+      "brand": "kleankanteen.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "8d8311c3dc2e986c25d8dd62985ee7e4cc58444acd4970b3d80f960913185600",
+      "brand": "seatosummit.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a3ef7cc036e86fd3c7373014ec45d382a6b5cd2b307997bb599e24773d9cc6b8",
+      "brand": "seatosummit.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f5b1942572940db704dfc10d79b2ca845801458164acba9738cc6ee7e6aca240",
+      "brand": "trueclassictees.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "203f9c77de1f91b50625cf6418dd3d8530b9f34c889d630e621cf5b123283506",
+      "brand": "trueclassictees.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f25f26716d34aa3918b1aeca9cb9a6d15efffabe369b8028b65b78fb8fabedff",
+      "brand": "briogeohair.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "57e0aed85c14234f9f7cffc9588d9564d134802f2bea04f86a20514c61c46d30",
+      "brand": "briogeohair.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "two-tier-centered-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "7320a7c0c6b9a747a5d6ede564c92036dd499f3c251fd4d9c87e1a91f8f795de",
+      "brand": "trueclassictees.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "9cd74b2afb1347bf5bb50151da60e504fc926b44ed76ddc0ecbf51b0b80184e3",
+      "brand": "beekman1802.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "222046a9c6b911e20b25554ea2ccb08d808db57a4c3d0232d1b1ba476e4fb444",
+      "brand": "beekman1802.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "38a92d3de37512f9e0a8fafdcd3d5ac601bb206fbe2b97e94a8e7c2c2652a2f9",
+      "brand": "beekman1802.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "b306be1aaaee11343b44ffdc13c0e5f254ee25bd47607083515ebdb0509701ce",
+      "brand": "avocadogreenmattress.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "762b807d2eed693b6c2be9ba68b5316d2767b2949e8de046c477f3d40b0ac28e",
+      "brand": "avocadogreenmattress.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "32949dc24a30552fb4a074d2ea562bf54bbcd914f2a1e99e832b47b2a823af70",
+      "brand": "drinkpartake.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "fde540e65ca9b09e2eb1774abcceab121d72921db5cefa7ecfc00f989758a2b7",
+      "brand": "drinkpartake.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "64fd657dfbbfa39b3fb1be446a2ac0d4cf7426717c635913ff1a8fa87f846cf3",
+      "brand": "shop.momofuku.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-left-links-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "0233a41d495cc9f590dd600268de10d069c8ceb3fb1d7c7b2db787712d300530",
+      "brand": "felixgray.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "cc050cfcd914d36d54bce3ec40049164b1e455e856b75e8cf93f732a5c411325",
+      "brand": "felixgray.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "cfddfcc522d1cc87ff99a4eb366e14803eb676d71c9b947e407a924b8d1a4363",
+      "brand": "mvmt.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "382aa8218639ec89b4a842e5aed6ae604aa5e45d30d03a1fc9451e1c46811258",
+      "brand": "mvmt.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c7116cf99df11f27a8ff62358eb0e9946cedf7d4f0ae47c1c2fd8a4dae6771f6",
+      "brand": "knockaround.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "5b7d68f5e6f3a59d7b07f3354b1c0a67c3e01f31e4b1555bd01b7bde29bfcf61",
+      "brand": "knockaround.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "fca23a9778e1a17222e7ccf6befaef24836b4cd2584ac51f949a9c8d6cdab6e9",
+      "brand": "mvmt.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "7bd8eb38b72b3ededa412af7ebfaf66ac90ec277e16af8a40e3f8950042b32de",
+      "brand": "knockaround.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d3b790e8b1730965f14ef0cd94be9a70d3e078024fbe36a9b60e7a3764f665f8",
+      "brand": "drinklmnt.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a1943b33737a859e2956722f5054a119f02e05e9bc843d60ccab529cf75d8d8f",
+      "brand": "loopearplugs.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e08015cc372899d00791e6a1ed4d2778844df0c10c157121a0bee71dd5b95b22",
+      "brand": "drinklmnt.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "53f77ddd1ef771f4fd136cac1c49094d8ebe41a062ab0a9c4870c7141b1d2ef3",
+      "brand": "loopearplugs.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "53dcbde293ec23ea0791a3e29b4b67df0b762746f0295d0ea6777a0ef1883bf5",
+      "brand": "loopearplugs.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c0022debb2b2b11f3add26a4ef037810e5d42042f7bec56ca0fc334f08db4b26",
+      "brand": "diggs.pet",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "9e14551f91d3242ae3776a70db0b2a3be8646dc3e58dd00d34a633932fedb8fa",
+      "brand": "zestypaws.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a300a3cde6d5d5ca8251f2475e75c4f665eca51939d256e6598a0fce3287d1f3",
+      "brand": "tuftandpaw.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "54758ec7da7ce39c18dde0882c46e4bb614eb3ed3a69505051c1a1df0b5d01e4",
+      "brand": "tuftandpaw.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "ccabb29e15c995e5c2d5ab6640ffd6250f47de0f7dec198f2d4e5d9d9971e98b",
+      "brand": "diggs.pet",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a4a9b60a1874563b1403ced8607d10528d8406c1a86945d61c8ca353e353354f",
+      "brand": "tuftandpaw.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "175d75283684c7d56f6427efd16d8b25c6b0011e2c86616f92325dbbb131ed3b",
+      "brand": "nemoequipment.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "28dc9eaf300b2874f8666fc60f287891d6c4e0a90f3c639dadfe7be9803177d9",
+      "brand": "darntough.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "96641d621f21bd09c5571b842022a980e25eba44945695f41c75aa2e3300c75f",
+      "brand": "darntough.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d06dd803c188cf7bdfaa3fe5266d88ed57593a888c27252ad2a1d7be9ad67829",
+      "brand": "nemoequipment.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "3009a1c673299a28b689fcb4beace905512d95f52c0b3a7e9c9f73bfab6ad82e",
+      "brand": "darntough.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "76b43f32629a1238ce88e425731fdf2bd0ce8708aa7d7bc35402429dae096f06",
+      "brand": "hest.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f33d68df1f9d5eb4c5dd7a3da836efef60c71ae908c0e719c1b1c01ede5546ef",
+      "brand": "hest.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e2090177bdfce84d7f861df8fe9d986bc98e293810f41dea9a7ff22f3857365b",
+      "brand": "hest.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d3ebcbe5e42c2b3882c91ccf89f9b04e1f2cbd134af5e4a2343032e2b681a5df",
+      "brand": "marinelayer.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f02c5736defef79528c67235a5bb881e203675ae6d365afcc573115f2d8d2cf7",
+      "brand": "marinelayer.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "2c24b577422305ee8bcd45295120791ee715380c0be756b19febed839c21ef07",
+      "brand": "marinelayer.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "99335c0cd445d63364135a207bf1345947c9661864b2299be85a815ea1242fd7",
+      "brand": "fentybeauty.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f09893d14b4ce7b97c78328b4a22d649c40e341a20c33a612b1a43becce75d60",
+      "brand": "fentybeauty.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "5d49546199ec10e85599740d4d140a9f2c1c4a7a45500406a5779be3451d9659",
+      "brand": "westman-atelier.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "49aa090e1b1f964d7b3559cc4751e5dd41fe0b1cbf4064df90fbd8b1b5300447",
+      "brand": "fentybeauty.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "87cbbd7c02bf76c71896987762ac1e35f185477a2927462f5601cc960122cfb5",
+      "brand": "westman-atelier.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "31e2eeaa38f265c9ea35c4fd19138c9a9bbcefe1efc0d1a757fe0418d9f9a81a",
+      "brand": "materialkitchen.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "2dee6f194732744a73e2d364bca64be1a0936b987b378f639449687f4255ca6b",
+      "brand": "bearaby.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "17708c42dd104d13eeeeab75c32c9054b93de1086353872593c301adeddc1e07",
+      "brand": "bearaby.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "8e763320612847456186383b2e8f8f69d7f6b634e6f826c547dde1b21f1b7cca",
+      "brand": "bearaby.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4da42ca7192ec54559b558b38535ecc076990d744a6859521f3768e486ae44ef",
+      "brand": "homesick.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "8a1727a2375c026c3685a35f49ca992b0e2f97ae5c0e42b84978b443cba275b7",
+      "brand": "homesick.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "9a66230882fad86dcc2cb2716e64d20e906a1a600062f3f91cea9634570559f2",
+      "brand": "bonescoffee.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "0c426fdaaf3786f16d9a3aa481e253c4ba0c000e1ed54782496c25b22ec4acfa",
+      "brand": "bonescoffee.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "0d9267f241a8e1afbe2df9ee1f9623c12893581232586d37a3318f63b5c3cead",
+      "brand": "bonescoffee.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "46cb2a3476419bc6253a80603bd36a3416317fe10f60270d10ccb6490fff157b",
+      "brand": "chamberlaincoffee.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1cb8abc3e29573caff105a335fd0083d79ae78b22f1992f98f0c4f0f4e610525",
+      "brand": "chamberlaincoffee.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "ed2e1df308f3dcd2669f6438bea704b3c9459282cea2c55a86fcd7670687cdb1",
+      "brand": "puravidabracelets.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "096fb2d565ff8015ac08e1e2cdb767432030f348a2f04f11df5632980902a1d3",
+      "brand": "puravidabracelets.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e755963e13e5988c56798712193abaab105d2e4e278b2ec1d02ee67491bc31ba",
+      "brand": "chamberlaincoffee.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "13d10b4e9e4fe387b7dd9d278e5afb8f32bceb1e7ca59c335b6c75fd0f0af891",
+      "brand": "puravidabracelets.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4f38526ba03c0f5401ea0f43e6b77038b4be28eee899386b47c903401f725cab",
+      "brand": "tourparavel.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f304ee8d4cff254dab6789e906d41bdae31416b5966d17fb10b7c62499182395",
+      "brand": "ugmonk.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "af491a1abf87d87fc34221b0996e226bddfaf6159ff764f82f554e9c1f37d352",
+      "brand": "ugmonk.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4a45f93113a3b46730a0aef85da3a1b68dc6a43762f10522d44d4a78367de9f9",
+      "brand": "bloomnu.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6807123e9d23b4fc8c4d6e1418a135611bd3fb6cd028160760462576189dcf38",
+      "brand": "bloomnu.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "0a73906bc9c25bb5913b447fa05cdac4e22b85829ccbab950c590d7cd5a75715",
+      "brand": "ghostlifestyle.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "db6ec8515be17f524fcd720c6f422ba25f8fe39ef66b030491b8b2968ab80581",
+      "brand": "myeq.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1ac0fe6570365ad61b4c038fd53dc1c5b6d8c74a66b0ce35d3415ada8bca5097",
+      "brand": "myeq.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "00407d8c91b5d8840b59e3395114f72111d2d39555016cabc6e726f3c772ab43",
+      "brand": "ghostlifestyle.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "894619c2412e82283346cfefdd73cc890cb4e9424a2ed60a91f3283bbd89c5b2",
+      "brand": "ghostlifestyle.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "8ea19efd9293117d756894fef9c740f8552bf902fb3bcfbb79d371d5d15b2c79",
+      "brand": "myeq.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "5b7db032b2179be548d59ab2890caa61288f99c9f29fbde1b96ca3eae9dde952",
+      "brand": "frida.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "62e7cb3232f6bf2a96baf421881e85d9291519bf7c6f012ec46d40f7b598236f",
+      "brand": "frida.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1c6a0259d8100f07cbce6ed9660de660e8e34e6fdb5702b73899f129803a8d6c",
+      "brand": "frida.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "095a8ba688667d1426c26f5c2e276fbc56b64f8a94fe63b15438f803359a41a3",
+      "brand": "honestpaws.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e648650ca05d4703d7a800219dd600685c4574e6937c4305d8e0e79ac78bc0fe",
+      "brand": "honestpaws.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e4f12237e7a0bf48d60648e0f7bd623520b8469ab7ec905cc4e9a694639fd69c",
+      "brand": "modkat.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "430075cf59ae53f8a4211613ca94f741208c711b6e4df1cacc06e08499747f01",
+      "brand": "modkat.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "78931afdb77574dee27c0bdca6938495f6aeeadc21d15019907264337cc3d2f8",
+      "brand": "modkat.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1e3fb84f9eb812e83de9af67697ca19b34b8e9271296ea15cfb5f5fe369725ba",
+      "brand": "kammok.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "53302e179e11883e4411d9f3e55c3b4ffe77323b739b33ee0991611f4d262d7b",
+      "brand": "kammok.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e90f9d3be14c303bab97e0215d9c72ba2ff98639137876f68568fe224ec834aa",
+      "brand": "hyperlitemountaingear.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a148566bc324f16ac0b5a342534b5ea9043f6fb44e8e6d4caa4db8451ce1223c",
+      "brand": "hyperlitemountaingear.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "ea7c8597117c763aed19c1a6727dc7d996f6d8a411c118b492c8e580ecf7d943",
+      "brand": "hyperlitemountaingear.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "95abb36d1b93095ebee6f6035dcc09e52c772cb0a1c935457426c1e39565776d",
+      "brand": "kammok.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c7c292a97ea6d534153966678136ca647e75a9c2c62074fe85e0f90b5a9f5d98",
+      "brand": "brumate.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-left-links-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "ffc32a2edaaaa4c478c5f3ce46947272d3190cd466de35c99bcf6c9006324001",
+      "brand": "gerbergear.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a5db5c3f17d39b8f82926f24c510c9645c585ca98d0bb788bbcdd5a93a940f8b",
+      "brand": "gerbergear.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "04c388a29ab7a5a6ad18d23c00587097f7c9b981dcd7ef52344c6c8efbf22329",
+      "brand": "gerbergear.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "19cbb1fcbfedc3ddbcd2d9a7c9d24c06e4cf3ced4227cf57ef5b9811d754febd",
+      "brand": "brumate.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "2c365718ea3e3734af3135760554109cdf50f6a9813a7644eccdea207232b7db",
+      "brand": "herbivorebotanicals.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4d23bc456f4777919382d820d958af0b30f03c5b465d8a5f1d8a18e032c458dd",
+      "brand": "herbivorebotanicals.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "37644df8d7b5d7de1fcfaceac7c0dbc11330fa09d76d0cc4f47afcfc62a0b0f3",
+      "brand": "herbivorebotanicals.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c30843680c5d89d95b220528453df7dfd3508542a0c41750a26d373e5ac96d1f",
+      "brand": "buffy.co",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6b5d18076b8b98c8360d46593cf0cb46037a2480718811beb9fb47f09467d1f5",
+      "brand": "buffy.co",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "97977b7d6ba934bd904a885c5cb3260c3a1dc4ac6c0819ad1b73b7ec93275ea1",
+      "brand": "deathwishcoffee.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1b522a6c5c3f0d648f7f68eeefae2eaa93bfabaa25ad8c29dc5e163c5476c21c",
+      "brand": "buffy.co",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6756e3218b34b4aceeee4813fa1e84f08fc89c30c9384fc3a9a4234e8e99397d",
+      "brand": "deathwishcoffee.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "acd3ca532fb8ed6564f9251af818a77543e528e924b400827f3e6d3a8adc7fb7",
+      "brand": "onyxcoffeelab.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "3472796c6802597edde7240e16ce113160b0b1d79d6d0311d73ab9b7476df827",
+      "brand": "herschel.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4f12a457f5aa6dd056c6e39d60032b1cd7efbd0dd9d2220874c244d8bd8bd6d7",
+      "brand": "herschel.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6c2b9b6e70bcb53a2b8189cef424f58449c18beb3e1f36b658ed68502e244ad3",
+      "brand": "quayaustralia.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "5f262ccec7dcbde7b2ed993a391dfd6a3b6bf6e24b19e711b17790b4ef1c64ca",
+      "brand": "quayaustralia.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "24c370bd78d92d267742c8775deee2d383fdc5761bf0aa6d47b05778219a1acf",
+      "brand": "quayaustralia.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "51905895ed2049c47a906f12a14ebf84da47f2d3414bc798c1a1c430930c88d8",
+      "brand": "moonjuice.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e3f82402414d405cc6f14398fcabf2716d53cb96afb407d2d0c0a467308c6afe",
+      "brand": "moonjuice.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "22af0cf51e5eca69fede4e96050587fe30dfcd9ee1663954e60e142de878bedb",
+      "brand": "ora.organic",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6bec5f50a45bed833dc346cad4324d37c5929a981d0f1db4d307f53b21a23c4c",
+      "brand": "ora.organic",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e2f73e98ed0c90ba1ec6cf616bdca998f1c1b035576f39e082b78104de21d879",
+      "brand": "drinkhydrant.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d7945a999d87e814086aa9509d618ad7bc25ee0b7a197efefc99b961d4bf97ab",
+      "brand": "drinkhydrant.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "b2deff8ebacccdf3aeb250627daea494e953b99af032b81f5176714099224064",
+      "brand": "mantasleep.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d644144522e5a8253e5e4765ef628d8dec6879848344134fe97ea016c00543b4",
+      "brand": "earthrated.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "68b7d4b1bdd1723dd84757c3149dca8e993b5008fd8d654a87afebb8b59ed963",
+      "brand": "mantasleep.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6102e92fd11dd3351eabdda1ca3b2a57de8b7f1901fc9106269516dc17666af8",
+      "brand": "mantasleep.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f0875064ebc25c0f219f864907f19e62a46211068e2d99a9ec68e2222e94a6d4",
+      "brand": "earthrated.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4f67fbb22c6cb06742eb4d92a5a6a90437adc204edcc333f7502bff63fe0c7bd",
+      "brand": "pupford.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "a135397890aad46584e1845fd36d039c248da50afeadb24542170d9ecb8b197b",
+      "brand": "pupford.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "8eb17d6d7a662853fe77662b1ba43ed4b4c1df3b7f0495b0cdd405b45c848977",
+      "brand": "pupford.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "ce361ba31187cf4f2818f092929103dc5951fac4088b39ae681380b5441490d1",
+      "brand": "openfarmpet.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c52c3137e1bdb770a5e20085f7686d905dc94a3eb385525406638f264c3ed663",
+      "brand": "openfarmpet.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "90c4d7c73c72c405d20a505dc3346037ce00978bfe1bd3bc98a9ecfa3ab6f819",
+      "brand": "openfarmpet.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f4b0106d48b27e4c67c4983fa5daba3b14b79d890a501ca8bcb6e513568fceff",
+      "brand": "eaglesnestoutfittersinc.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "5d335a303ded367ec4802ba4747cd9e69838c529aa2f529573e9f44484dbdd31",
+      "brand": "eaglesnestoutfittersinc.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "bfa61e58a5beddfd136157807d9a5766c46541be11533b783888eceb5df91337",
+      "brand": "eaglesnestoutfittersinc.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "9d90f8bc2cae289a10c2eef9de9ca1d43ac31d4968588257e6b89a64b5320dc1",
+      "brand": "boteboard.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "b67722539c64a9b3b5dc3884fdf4fab8dc09bc3575efcfcfb41ed47bf9c687e9",
+      "brand": "boteboard.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c1b68d42f65a1730bc31f7cfd222a46f1c69fdd89553a8cba4b7201694fcbca8",
+      "brand": "olaplex.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4f27477063b8a411dc33094e3d49219aaadcc184eb207b17280ddeff65a2f0b3",
+      "brand": "otherland.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "cea45eeaf59894a82cbea358362cc5cb0735beb63c36c502e07c5b5c6071150a",
+      "brand": "drinkghia.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-left-links-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1d538b699858577e7d3a2b9bf2485179d98d0ebd3ea2b3a799f04c378b81a158",
+      "brand": "drinkghia.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1f1c1635fb775ea112838114148c85e424e0ae33ee235cf31e20c90507ca3fa5",
+      "brand": "otherland.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d7c18a83e9524d475195baf474d35ef9b2f6504bf6721b9a33d4b1ce680967a5",
+      "brand": "diasporaco.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-inline-navigation",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "134d37619376b00d9ebc39cbf8953538041aada5b9d8192eb914d5dcde037244",
+      "brand": "diasporaco.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d2fdb963b0ed916444d4ccc795876c1bc840ee89dce69b3e265d35294e613409",
+      "brand": "drinkspindrift.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "31c66ad1d2c7ec8b60fe0f943d085bf195f16669de1a3edf4896df8aec4403c4",
+      "brand": "drinkspindrift.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "6dcda494a33004cfc51abb3de797995b13746fbae4ea7407e0e85b02bee6f3fb",
+      "brand": "drinkspindrift.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f6dfe5e4f3e5489e080148247a44d1bfc1306c28a27c2177c151c94043a2a4af",
+      "brand": "peakdesign.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4d1c9b7bf242d43b69b8d5c26f283926193022f7ec0d92366d55a6c06b8a7ea5",
+      "brand": "peakdesign.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "4bd603c37c2f2ddbdb4eab3d233cd41ff97a38aee236c15e2a87b7ab376d27a6",
+      "brand": "lovewellness.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "f82346d7a94fad98cc03934c7c4177bea6dab3b87b38165c06b0f5cbfbf8519c",
+      "brand": "lovewellness.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1e2e8fc7b77d350373c262e2dd1bfe530d857fcfd644ca06ed0b3fe204a465ce",
+      "brand": "lovewellness.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "18b5099cc6bdfeba7f932a4da46a9cb9a0d15b72b522145757c5b6205190bb15",
+      "brand": "curehydration.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "68c66511fd90c8cb11bcb027e2abfcfcc9f47f9917175bb1d93ff8ad6f5c0314",
+      "brand": "curehydration.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "e1f4d211651dfb46e7626da107c2d30fe05715fbdf73f0171d3b2abfb0b8e141",
+      "brand": "perelelhealth.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "1078299c7553985737f8cb7a738e0167bfd2bd443b6a624f8dd0468c3e6721bb",
+      "brand": "perelelhealth.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "af4e8ea8055f2c9b3020172d4cb27684c0818c1741b12cff3a9f91ee9107a8db",
+      "brand": "petfinn.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "0b35e0ab7f1466f1cf86647c88f36ba4576537a39b9aa38cd3e437b5a3b4b94a",
+      "brand": "petfinn.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-utility-header",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "160c4c45b33adb59fa9ac06bb64ccc7b59f770022b67c778de7a3f42d36ead52",
+      "brand": "boccesbakery.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "d410b6b63f266c4b3c7361529ac05e01a8c0ace7cbbd5777c796bac13eec09c7",
+      "brand": "boccesbakery.com",
+      "pageType": "product",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "79b01b0ee07684621dff433e637d8ed29e4ae86f79d570ed9f86faa06546acc7",
+      "brand": "howlerbros.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "31f9bc662d8540133f1cf4cea3ffeb4473539fcbd1ad94323f45cfa8c5235265",
+      "brand": "howlerbros.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "402361edba219182c0e2f2036495d2717fe18c0a6d6502af09996aeb14d06541",
+      "brand": "kelty.com",
+      "pageType": "collection",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    },
+    {
+      "captureSha256": "c26f18e31d894a627e8049c9fcf213b3ad75ec5ce485df1b6b9f77a480143e29",
+      "brand": "kelty.com",
+      "pageType": "home",
+      "viewport": "mobile",
+      "axis": "nav-architecture",
+      "value": "split-nav-center-logo",
+      "action": "rejected"
+    }
+  ]
+}

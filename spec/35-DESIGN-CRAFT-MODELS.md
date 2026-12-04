@@ -1,6 +1,6 @@
 # 35 — Design Craft Models: the DTC craft vocabulary, perception model, and decision model
 
-> Status: **P1 BUILT** · **P2: M1 MET on wave 1 (dataset v0.3.0: taxonomy + benchmarks); Design Conversion MCP built; wave 2 + gold set next** (2026-11-25) · MVP defined 2026-11-18
+> Status: **P1 BUILT** · **P2: M1 MET on wave 1 (dataset v0.3.0: taxonomy + benchmarks); Conversion Design MCP built; wave 2 + gold set next** (2026-11-25) · MVP defined 2026-11-18
 > Owner project: `marketing-os/` (open core). Hosted serving + outcome data live in `marketing-os-app/`.
 > Origin: the "stroke-level decision model" idea, 2026-11-18.
 > Builds on: spec 21 (Brand Conversion Design Agent), the shipped `packages/design-loop` executor, spec 22 (brand.md), spec 23 (Design Surfaces), spec 20 (Action gate).
@@ -141,16 +141,16 @@ open base model   (public preference data, open weights)
   the tenant's DESIGN.md tokens. The model chooses *which* axis to move, and the brand
   decides *where* it can land.
 
-### 3.4 Delivery surface: the Design Conversion MCP
+### 3.4 Delivery surface: the Conversion Design MCP
 
-`packages/design-conversion-mcp` (MIT) puts the vocabulary, taxonomy, benchmarks and stroke ranking in front
+`packages/conversion-design-mcp` (MIT) puts the vocabulary, taxonomy, benchmarks and stroke ranking in front
 of any MCP client, with conversion orientation as the organizing idea: every answer is framed by the
 purchase-path stage it serves, and every stroke carries its evidence and its caveats. The same transport-free
 core runs two ways:
 
 | | Open (local) | Hosted (Marketing OS) |
 |---|---|---|
-| Transport | stdio (`npx @avant-garde/design-conversion-mcp`) | Stateless Streamable HTTP (`createHttpHandler`) |
+| Transport | stdio (`npx @avant-garde/conversion-design-mcp`) | Stateless Streamable HTTP (`createHttpHandler`) |
 | Auth | none | Account-scoped token, issued at registration (no Shopify install needed), or a tenant `mos_` token |
 | Vision model | the user's key (any OpenAI-compatible VLM) | ours, metered per audit through `authorize` |
 | Capture | local Playwright | screenshots first (no browser on serverless) |
@@ -300,7 +300,7 @@ labeled by `gemini-3.1-pro-preview` (D1 resolved: Gemini teacher, pinned id),
   admitted values (omitted → `other`, duplicates dropped, inventions ignored). The groupings are cached, and a
   reviewer override file can move any value. Wave 1: 87 families on 23 axes, 0 repairs. Conventions, strengths
   and strokes are measured on families, and a stroke targets the family's most-used value in the category.
-- **Design Conversion MCP (`packages/design-conversion-mcp`).** The open, conversion-oriented delivery surface
+- **Conversion Design MCP (`packages/conversion-design-mcp`).** The open, conversion-oriented delivery surface
   for the vocabulary. Six read-only tools: `design_audit_page` (Playwright capture → teacher VLM label →
   strokes), `design_audit_screenshot`, `design_suggest_strokes` (no model call), `design_benchmark`,
   `design_vocabulary`, `design_report`. Resources: method, lens, taxonomy, per-category benchmarks. Prompt:
@@ -373,5 +373,5 @@ labeled by `gemini-3.1-pro-preview` (D1 resolved: Gemini teacher, pinned id),
 - **D4** Category taxonomy: Shopify's product taxonomy top level vs our own.
 - **D5** Pre-install registration for the hosted MCP: where people register (avant-garde.ai site, a public
   marketing-os-app route, or OAuth from an MCP client), how the account is verified, and the audit quota per account.
-- **D6** Publish `@avant-garde/design-craft` + `@avant-garde/design-conversion-mcp` to npm. The hosted mount
+- **D6** Publish `@avant-garde/design-craft` + `@avant-garde/conversion-design-mcp` to npm. The hosted mount
   and the `npx` quick start both depend on it.

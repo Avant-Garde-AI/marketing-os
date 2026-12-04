@@ -22,7 +22,7 @@ export const PROTOCOL_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"] as c
 export const SERVER_NAME = "conversion-design";
 /** The dataset rendered as linked Markdown (design-craft `atlas`), for humans to follow a move's evidence. */
 export const ATLAS_URL = "https://github.com/Avant-Garde-AI/marketing-os/tree/main/packages/design-craft/atlas";
-export const SERVER_VERSION = "0.2.0";
+export const SERVER_VERSION = "0.2.1";
 
 export interface ConversionDesignDeps {
   vocabulary: Vocabulary;

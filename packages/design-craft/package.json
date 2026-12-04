@@ -1,6 +1,6 @@
 {
   "name": "@avant-garde/design-craft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "The DTC design-craft vocabulary, perception labeling pipeline, and open label dataset behind Marketing OS's stroke-level design models (spec 35)",
   "type": "module",
   "license": "MIT",

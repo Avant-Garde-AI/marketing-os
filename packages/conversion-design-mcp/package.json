@@ -1,6 +1,6 @@
 {
   "name": "@avant-garde/conversion-design-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Conversion-oriented design MCP: audit a storefront page against the open DTC craft vocabulary and its category's conventions, and get the next design moves (spec 35)",
   "type": "module",
   "license": "MIT",

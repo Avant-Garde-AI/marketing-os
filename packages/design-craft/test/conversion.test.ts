@@ -264,3 +264,24 @@ describe("vocabularyReport", () => {
     expect(resolvedObservations(v, records[0]!).length).toBe(3);
   });
 });
+
+describe("suggestStrokes page applicability (bundled dtc-v1)", () => {
+  // Regression: with a large corpus a stray label (accordions seen on a homepage) put
+  // product-page moves on homepage audits via the viewport benchmark's pageTypes.
+  it("never suggests an axis off its page type without page-level evidence", async () => {
+    const { readFileSync } = await import("node:fs");
+    const at = (f: string) => JSON.parse(readFileSync(new URL(`../corpus/dtc-v1/${f}`, import.meta.url), "utf8"));
+    const benchmarks = at("benchmarks.json"), taxonomy = at("taxonomy.json");
+    for (const pageType of ["home", "collection", "product"] as const) {
+      for (const viewport of ["desktop", "mobile"] as const) {
+        const plan = suggestStrokes({ benchmarks, taxonomy, category: "home", pageType, viewport, facets: {}, limit: 30 });
+        const pageLevel = benchmarks.categories.home.pages[`${pageType}:${viewport}`] ?? {};
+        for (const s of plan.strokes) {
+          const seeded = DTC_SEED_AXES.find((a) => a.axis === s.axis)?.pages.includes(pageType);
+          expect(seeded || (pageLevel[s.axis]?.brands ?? 0) >= 4, `${s.axis} on ${pageType}:${viewport}`).toBe(true);
+        }
+        if (pageType === "home") expect(plan.strokes.map((s) => s.axis)).not.toContain("product-detail-disclosure");
+      }
+    }
+  });
+});

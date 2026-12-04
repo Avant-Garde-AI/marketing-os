@@ -443,10 +443,17 @@ export const STROKE_CAVEATS = [
 ];
 
 /** Axes a page type can show: the ontology's page hints plus any page type the corpus observed. */
-function axisApplies(axis: string, page: PageType, bench: AxisBenchmark | undefined): boolean {
+/**
+ * Does this axis belong on this page type? The seed ontology says so, or enough brands answered
+ * it on this page type and viewport. "Seen on this page type at all" (the viewport benchmark's
+ * pageTypes) is only the fallback when there is no page-level data: with a large corpus, a stray
+ * label (accordions on a homepage) would otherwise put product-page moves on a homepage.
+ */
+function axisApplies(axis: string, page: PageType, wide: AxisBenchmark | undefined, pageLevel: Record<string, AxisBenchmark> | undefined, minAnswering: number): boolean {
   const seed = DTC_SEED_AXES.find((s) => s.axis === axis);
   if (seed?.pages.includes(page)) return true;
-  return !!bench?.pageTypes.includes(page);
+  if (pageLevel) return (pageLevel[axis]?.brands ?? 0) >= minAnswering;
+  return !!wide?.pageTypes.includes(page);
 }
 
 /**
@@ -479,7 +486,7 @@ export function suggestStrokes(o: SuggestOptions): StrokePlan {
     const bench = narrow && narrow.brands >= minAnswering ? narrow : wide;
     const axisScope = bench === narrow ? `${scope} ${o.pageType}` : scope;
     const role = conversionRole(axis);
-    if (!role || !axisApplies(axis, o.pageType, bench)) continue;
+    if (!role || !axisApplies(axis, o.pageType, wide, pageAxes, minAnswering)) continue;
     const current = facets[axis] ?? null;
     const shown = axis in facets || novelByAxis.has(axis);
     if (bench.brands < minAnswering) {

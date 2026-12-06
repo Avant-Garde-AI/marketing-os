@@ -433,7 +433,22 @@ export interface SuggestOptions {
   minAnswering?: number;
   /** Minimum share for a value to be a convention (default 0.3). */
   minShare?: number;
+  /**
+   * Axes whose answer was dropped (e.g. by a viewport guard). No move is suggested on them: an
+   * empty answer would otherwise read as "the page doesn't do this" and advise adding what's there.
+   */
+  unanswered?: string[];
 }
+
+/**
+ * Axes every storefront page has an answer for: there is always some navigation. A missing
+ * answer here is a labeling miss (on mobile the labeler sometimes files the header under an
+ * axis it invents), never "the page doesn't do this", so it never becomes an "adopt" move.
+ */
+export const ALWAYS_ANSWERED_AXES = ["nav-architecture"];
+
+/** A family or value that names doing nothing on an axis (`no-social-proof`, `zero-social-proof`). */
+const ABSENCE = /^(no|zero|none|without)-/;
 
 export const STROKE_CAVEATS = [
   "Ranking uses category prevalence among the corpus's DTC brands, a convention signal, not measured conversion lift. Treat each stroke as a hypothesis to test.",
@@ -480,6 +495,8 @@ export function suggestStrokes(o: SuggestOptions): StrokePlan {
     plan.caveats.push(`"${o.category}" has fewer than ${o.benchmarks.minBrands} brands in the corpus, so the cross-category benchmark ("${key}") was used.`);
   }
 
+  const unanswered = new Set([...(o.unanswered ?? []).map(normalizeAxis), ...ALWAYS_ANSWERED_AXES]);
+  const notAssessed: string[] = [];
   for (const [axis, wide] of Object.entries(benchAxes)) {
     // The narrowest scope with enough brands: this page type on this viewport, else the viewport.
     const narrow = pageAxes?.[axis];
@@ -487,6 +504,10 @@ export function suggestStrokes(o: SuggestOptions): StrokePlan {
     const axisScope = bench === narrow ? `${scope} ${o.pageType}` : scope;
     const role = conversionRole(axis);
     if (!role || !axisApplies(axis, o.pageType, wide, pageAxes, minAnswering)) continue;
+    if (unanswered.has(axis) && !facets[axis]) {
+      notAssessed.push(axis);
+      continue;
+    }
     const current = facets[axis] ?? null;
     const shown = axis in facets || novelByAxis.has(axis);
     if (bench.brands < minAnswering) {
@@ -519,6 +540,8 @@ export function suggestStrokes(o: SuggestOptions): StrokePlan {
 
     const gap = top.share - currentShare;
     if (top.share < minShare || top.brands < 3 || gap < 0.2) continue;
+    // "Adopt no social proof" is not a move: with no answer, the page may already do nothing there.
+    if (!current && ABSENCE.test(top.key) && ABSENCE.test(top.target)) continue;
     if (season && role.lever === "motivation") {
       plan.seasonal.push({
         axis, convention: units.level === "family" ? top.label : top.target, brands: top.brands, answering: bench.brands, share: top.share,
@@ -560,6 +583,9 @@ export function suggestStrokes(o: SuggestOptions): StrokePlan {
         ? `${top.brands} of ${bench.brands} ${axisScope} brands answering "${axis}" make ${what}${units.level === "family" ? ` (most often "${top.target}")` : ""}; this page uses "${current}"${cur && units.level === "family" ? ` (${cur.label}, ${pct(currentShare)})` : ` (${pct(currentShare)})`}.`
         : `${top.brands} of ${bench.brands} ${axisScope} brands answering "${axis}" make ${what}${units.level === "family" ? ` (most often "${top.target}")` : ""}; this page showed no admitted treatment here.`,
     });
+  }
+  if (notAssessed.length) {
+    plan.caveats.push(`Not assessed: ${notAssessed.join(", ")}. The labeler gave no usable answer (missing, or not possible at this viewport), so no move is suggested there. Re-audit, or describe it to design_suggest_strokes.`);
   }
   plan.strokes.sort((x, y) => y.score - x.score || x.axis.localeCompare(y.axis));
   plan.strokes = plan.strokes.slice(0, o.limit ?? 8);

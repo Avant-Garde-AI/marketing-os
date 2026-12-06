@@ -284,4 +284,34 @@ describe("suggestStrokes page applicability (bundled dtc-v1)", () => {
       }
     }
   });
+
+  // Regression: a mobile nav answer dropped by the viewport guard read as "no navigation
+  // decision", so the audit told pages that already have a hamburger to add one.
+  it("never turns a missing navigation answer into 'add navigation', and says so", async () => {
+    const { readFileSync } = await import("node:fs");
+    const at = (f: string) => JSON.parse(readFileSync(new URL(`../corpus/dtc-v1/${f}`, import.meta.url), "utf8"));
+    const base = { benchmarks: at("benchmarks.json"), taxonomy: at("taxonomy.json"), category: "home", pageType: "home" as const, viewport: "mobile" as const, limit: 30 };
+    const blank = suggestStrokes({ ...base, facets: {} });
+    expect(blank.strokes.map((s) => s.axis)).not.toContain("nav-architecture");
+    expect(blank.caveats.join(" ")).toContain("Not assessed: nav-architecture");
+    // A real answer is still assessed: desktop-style split nav on mobile is a move away.
+    const answered = suggestStrokes({ ...base, facets: { "nav-architecture": "split-nav-center-logo" } });
+    expect(answered.strokes.map((s) => s.axis)).toContain("nav-architecture");
+    // A dropped answer is unknown even when the axis would otherwise be optional.
+    const dropped = suggestStrokes({ ...base, facets: {}, unanswered: ["cart-surface"] });
+    expect(dropped.strokes.map((s) => s.axis)).not.toContain("cart-surface");
+  });
+
+  it("never suggests adopting an absence on an unanswered axis", async () => {
+    const { readFileSync } = await import("node:fs");
+    const at = (f: string) => JSON.parse(readFileSync(new URL(`../corpus/dtc-v1/${f}`, import.meta.url), "utf8"));
+    for (const category of ["home", "apparel", "beauty", "all"]) {
+      for (const pageType of ["home", "collection", "product"] as const) {
+        for (const viewport of ["desktop", "mobile"] as const) {
+          const plan = suggestStrokes({ benchmarks: at("benchmarks.json"), taxonomy: at("taxonomy.json"), category, pageType, viewport, facets: {}, limit: 30 });
+          for (const s of plan.strokes) expect(s.to, `${category} ${pageType}:${viewport} ${s.axis}`).not.toMatch(/^(no|zero|none|without)-/);
+        }
+      }
+    }
+  });
 });

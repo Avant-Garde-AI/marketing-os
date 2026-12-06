@@ -155,6 +155,49 @@ export function parseLabelResponse(raw: string, v: Vocabulary): ParsedLabel {
   return { facets: values, rejectedFacets: rejected, proposals, malformedProposals: malformed, ...(notes ? { notes } : {}) };
 }
 
+// ── Viewport guards ──────────────────────────────────────────────────────────
+
+/**
+ * Answers the labeler is known to give on a viewport where they can't be true.
+ * Once a vocabulary exists, the model fills facets from the admitted enum, and
+ * on a collapsed mobile header (hamburger + icons) it picked desktop link
+ * layouts: 195 wave-2 records (corpus/dtc-v1/label-corrections.json). Live
+ * audits hit the same bias, so the guard runs on every label, not only when the
+ * dataset is built. A guarded answer is rejected, never remapped: an
+ * unanswered axis gives no advice, a wrong one gives wrong advice.
+ */
+export const VIEWPORT_GUARDS: { axis: string; viewport: Capture["viewport"]; values: string[] }[] = [
+  {
+    axis: "nav-architecture",
+    viewport: "mobile",
+    values: [
+      "split-nav-center-logo",
+      "centered-logo-split-navigation",
+      "balanced-split-navigation",
+      "split-link-navigation",
+      "split-utility-header",
+      "split-inline-navigation",
+      "split-left-links-center-logo",
+      "two-tier-centered-logo",
+    ],
+  },
+];
+
+export function applyViewportGuards(
+  label: Pick<ParsedLabel, "facets" | "rejectedFacets">,
+  viewport: Capture["viewport"],
+): Pick<ParsedLabel, "facets" | "rejectedFacets"> {
+  const facets = { ...label.facets };
+  const rejectedFacets = [...label.rejectedFacets];
+  for (const g of VIEWPORT_GUARDS) {
+    const v = facets[g.axis];
+    if (g.viewport !== viewport || !v || !g.values.includes(v)) continue;
+    facets[g.axis] = null;
+    rejectedFacets.push({ axis: g.axis, value: v });
+  }
+  return { facets, rejectedFacets };
+}
+
 // ── Labeling ─────────────────────────────────────────────────────────────────
 
 export function vocabularyRef(v: Vocabulary): string {
@@ -175,7 +218,8 @@ export async function labelCapture(
     text: buildLabelPrompt(deps.vocabulary, capture),
     images,
   });
-  const label = parseLabelResponse(raw, deps.vocabulary);
+  const parsed = parseLabelResponse(raw, deps.vocabulary);
+  const label = { ...parsed, ...applyViewportGuards(parsed, capture.viewport) };
   return labelRecordSchema.parse({
     brand: capture.brand,
     category: capture.category,

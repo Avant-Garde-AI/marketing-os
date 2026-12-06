@@ -97,9 +97,9 @@ brands it rests on, and example brands you can go and look at.
   so each move can be measured and reverted.
 - **Brand axes aren't flattened.** Type, ground, photography, motion and brand story are never suggested
   as strokes. A rare choice there is reported as *distinctive*, because it is often the brand's edge.
-- **Season is reported, not followed.** The wave-1 benchmarks were captured during Black Friday 2026, so
+- **Season is reported, not followed.** The benchmarks were captured in the 2026 holiday season (Nov 19 to Dec 4), so
   promotional conventions (hero message, offers, overlays) show up under `seasonal`, not as strokes,
-  until the January wave lands.
+  until a post-holiday capture lands.
 - **Desktop is compared with desktop**, and mobile with mobile.
 - **Small categories fall back.** A category with fewer than 5 brands uses the cross-category benchmark,
   and the plan says so.

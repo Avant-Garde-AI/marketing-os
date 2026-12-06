@@ -100,6 +100,28 @@ describe("labelCapture", () => {
     expect(model.calls[0]!.images).toBe(2);
   });
 
+  it("rejects a desktop link layout labeled on a mobile header, and keeps it on desktop", async () => {
+    const v = emptyVocabulary();
+    for (const brand of ["a.com", "b.com", "c.com"]) {
+      observe(v, { axis: "nav-architecture", value: "split-nav-center-logo", brand, origin: "earned" });
+      observe(v, { axis: "nav-architecture", value: "hamburger-and-icons", brand, origin: "earned" });
+    }
+    const reply = JSON.stringify({ facets: { "nav-architecture": "split-nav-center-logo" }, proposals: [] });
+    const read = async () => Buffer.from("png");
+
+    const mobile = await labelCapture(capture("m.com", { viewport: "mobile" }), { model: stubModel(reply), vocabulary: v, readImage: read });
+    expect(mobile.facets["nav-architecture"]).toBeNull();
+    expect(mobile.rejectedFacets).toContainEqual({ axis: "nav-architecture", value: "split-nav-center-logo" });
+    expect(mobile.proposals).toEqual([]);
+
+    const desktop = await labelCapture(capture("d.com"), { model: stubModel(reply), vocabulary: v, readImage: read });
+    expect(desktop.facets["nav-architecture"]).toBe("split-nav-center-logo");
+
+    const hamburger = JSON.stringify({ facets: { "nav-architecture": "hamburger-and-icons" }, proposals: [] });
+    const ok = await labelCapture(capture("h.com", { viewport: "mobile" }), { model: stubModel(hamburger), vocabulary: v, readImage: read });
+    expect(ok.facets["nav-architecture"]).toBe("hamburger-and-icons");
+  });
+
   it("includes seed axes for the page type in the prompt", () => {
     const p = buildLabelPrompt(emptyVocabulary(), { pageType: "cart", viewport: "mobile", url: "https://x.com/cart", category: "home" });
     expect(p).toContain("cart-surface");

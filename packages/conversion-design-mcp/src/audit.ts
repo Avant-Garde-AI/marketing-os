@@ -8,7 +8,7 @@
  */
 import { createHash } from "node:crypto";
 import {
-  brandKey, labelCapture, resolvedObservations, suggestStrokes, unresolvedProposals,
+  brandKey, labelCapture, resolvedObservations, suggestStrokes, unresolvedProposals, VIEWPORT_GUARDS,
   type Benchmarks, type Capture, type PageType, type StrokePlan, type Taxonomy, type VisionModel, type Vocabulary,
 } from "@avant-garde/design-craft";
 
@@ -66,11 +66,19 @@ export async function auditImages(
     vocabulary: deps.vocabulary,
     readImage: async (p) => files.get(p)!,
   });
-  const facets = Object.fromEntries(resolvedObservations(deps.vocabulary, label).map((o) => [o.axis, o.value]));
+  // An answer the viewport guard dropped is unknown, not absent: keep it out of the facets and
+  // tell the ranker, or "no hamburger" turns into "add a hamburger" on a page that has one.
+  const guarded = label.rejectedFacets
+    .filter((r) => VIEWPORT_GUARDS.some((g) => g.axis === r.axis && g.viewport === capture.viewport && g.values.includes(r.value)))
+    .map((r) => r.axis);
+  const facets = Object.fromEntries(
+    resolvedObservations(deps.vocabulary, label).filter((o) => !guarded.includes(o.axis)).map((o) => [o.axis, o.value]),
+  );
   const novel = unresolvedProposals(deps.vocabulary, label);
   const plan = suggestStrokes({
     facets,
     novel,
+    unanswered: guarded,
     category,
     pageType: input.pageType,
     viewport: input.viewport,
